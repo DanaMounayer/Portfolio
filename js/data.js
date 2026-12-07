@@ -64,7 +64,7 @@ window.PROJECTS = [
       "Random Forest was the most robust model overall. Blood sugar, systolic blood pressure and hemoglobin came out as the strongest predictors.",
     result: { value: "0.951", label: "AUC, with 84.7% test accuracy" },
     tech: ["Python", "scikit-learn", "XGBoost", "SMOTE", "Pandas", "Matplotlib"],
-    link: "https://github.com/DanaMounayer/CS4082-Machine-Learning-Project"
+    link: "https://github.com/DanaMounayer/CS4082-Machine-Learning/tree/main/project"
   },
   {
     summary:
@@ -84,7 +84,7 @@ window.PROJECTS = [
       "84.85% accuracy on clean data, and the pipeline degraded gracefully under attack: the worst case, 5% label poisoning, still reached 81.9%. Federated training converged in five rounds.",
     result: { value: "84.85%", label: "accuracy on clean data, never dropping more than 3 points under attack" },
     tech: ["PySpark", "Spark MLlib", "Kafka", "Federated Learning", "Pandas", "NumPy"],
-    link: "https://github.com/DanaMounayer/CS4074-Big-Data-Analytics-Project"
+    link: "https://github.com/DanaMounayer/CS4074-Big-Data-Analytics/tree/main/project"
   },
   {
     summary:
