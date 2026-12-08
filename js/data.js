@@ -3,6 +3,8 @@
 
   PROJECTS
     featured: true  -> shown as a large case study at the top of "Work"
+    wide: true      -> card spans the full row
+    parts           -> optional sub-projects shown inside the card: { name, meta, text, highlight, links: [{ label, href }] }
     result          -> the headline number shown beside a featured project
     categories      -> used by the filter buttons (ids from CATEGORIES)
 
@@ -23,43 +25,50 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
-    summary:
-      "A bilingual Arabic/English web app that raises early awareness of preeclampsia among Saudi and Arab women. I designed a Risk × Reliability × Time framework that shows screening priority, data completeness and pregnancy-stage timing as separate readings instead of one opaque score. We made it through to the final stage of the challenge and pitched there, and received a Certificate of Appreciation.",
     name: "Badira (بادرة)",
-    highlight: "Finalist · pitched at the final stage",
-    meta: "StartSmart Saudi · 2026",
-    short: "Bilingual app that flags preeclampsia risk early, showing risk, data reliability and timing as three separate readings.",
-    title: "Badira (بادرة): a preeclampsia early-awareness app",
-    course: "StartSmart Saudi University Challenge · Sep–Nov 2026 · with Jwdee Alamam",
-    categories: ["ai", "web"],
-    problem:
-      "Preeclampsia is often recognised late, and a single risk score doesn't tell a mother how far to trust it or when to act.",
-    approach:
-      "We built a bilingual Arabic/English web app that raises early awareness of preeclampsia among Saudi and Arab women. I designed a Risk × Reliability × Time framework that shows screening priority, data completeness and pregnancy-stage timing as three separate readings instead of one opaque score.",
-    outcome:
-      "A working prototype that produces a structured summary to share with a healthcare provider. We qualified through local judging to the final stage, pitched Badira to the judges and received a Certificate of Appreciation.",
-    result: { value: "3 readings", label: "risk, reliability and timing, instead of one opaque score" },
-    tech: ["Web App", "Arabic / English", "Risk Framework", "Healthcare AI", "Pitching"],
-    demo: "https://badira-ai.netlify.app/",
-    demoLabel: "Try the prototype",
+    wide: true,
+    highlight: "StartSmart finalist · 0.988 missing-info recall",
+    meta: "2026 · with Jwdee Alamam",
+    short: "Early awareness of preeclampsia risk, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. Badira grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
+    title: "Badira (بادرة): early awareness of preeclampsia risk",
+    course: "StartSmart Saudi · Senior Project · CS4083 NLP · with Jwdee Alamam",
+    categories: ["ai", "web", "data"],
+    summary:
+      "Badira raises early awareness of preeclampsia among Saudi and Arab women. It began as a bilingual app that reached the StartSmart Saudi final, continues as my senior project, and gained BADIRA Voice, an NLP layer that turns clinical notes into a structured risk profile.",
+    tech: ["Healthcare AI", "Risk Framework", "NLP", "Arabic / English", "Web App"],
+    tagCount: 3,
+    link: null,
     photos: [{ src: "images/experience/startsmart-final-2026.webp", caption: "Finalists and organisers at the StartSmart final stage" }],
     photosLabel: "Photo from the final",
-    link: "https://github.com/DanaMounayer/Start-Smart-Badira"
-  },
-  {
-    name: "BADIRA Voice",
-    highlight: "0.988 missing-info recall · 95.3% status accuracy",
-    meta: "Natural Language Processing · 2026",
-    short: "Turns clinical notes into a structured preeclampsia risk profile, a missing-information list and a clinical summary.",
-    title: "BADIRA Voice: extracting preeclampsia risk factors from clinical notes",
-    course: "Natural Language Processing · CS4083 · Fall 2026 · with Jwdee Alamam",
-    categories: ["ai", "web"],
-    summary:
-      "The NLP layer of BADIRA. On 2,357 MTSamples notes I compared a rule-based pipeline (negation, uncertainty, family history, time and spoken numbers) with logistic-regression classifiers trained on its weak labels, testing bag-of-words, TF-IDF, Word2Vec, GloVe and LDA topic features. Against human labels: 95.3% status accuracy and 0.988 recall on missing information.",
-    tech: ["NLP", "Python", "scikit-learn", "Information Extraction", "Negation Detection", "Word Embeddings"],
-    link: "https://github.com/DanaMounayer/CS4083-Natural-Language-Processing/tree/main/project",
-    demo: "https://badiravoice.netlify.app",
-    demoLabel: "Try the prototype"
+    parts: [
+      {
+        name: "StartSmart app",
+        meta: "StartSmart Saudi · Sep–Nov 2026",
+        text: "Bilingual Arabic/English web app showing risk, data reliability and pregnancy-stage timing as three separate readings instead of one opaque score. Pitched at the final stage and received a Certificate of Appreciation.",
+        highlight: "Finalist · pitched at the final stage",
+        links: [
+          { label: "Try the prototype", href: "https://badira-ai.netlify.app/" },
+          { label: "GitHub", href: "https://github.com/DanaMounayer/Start-Smart-Badira" }
+        ]
+      },
+      {
+        name: "Senior project",
+        meta: "Effat University · 2026",
+        text: "A self-adaptive framework that profiles clinical datasets to choose models for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware estimates. Supervised by Dr. Naila Marir.",
+        highlight: "Risk × Reliability × Time",
+        links: []
+      },
+      {
+        name: "BADIRA Voice",
+        meta: "NLP · CS4083 · Fall 2026",
+        text: "The NLP layer: extracts preeclampsia risk factors from clinical notes into a Woman Profile, a Missing Information list and a Clinical Summary. Rule-based and weakly supervised strategies compared on 2,357 MTSamples notes.",
+        highlight: "95.3% status accuracy · 0.988 missing-info recall",
+        links: [
+          { label: "Try the prototype", href: "https://badiravoice.netlify.app" },
+          { label: "GitHub", href: "https://github.com/DanaMounayer/CS4083-Natural-Language-Processing/tree/main/project" }
+        ]
+      }
+    ]
   },
   {
     name: "LABEEB (لبيب)",
@@ -73,19 +82,6 @@ window.PROJECTS = [
       "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset.",
     tech: ["PyTorch", "LSTM", "Knowledge Distillation", "MC Dropout", "TinyDL"],
     link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project"
-  },
-  {
-    name: "BADIRA Senior Project",
-    highlight: "Risk × Reliability × Time",
-    meta: "Senior Project · 2026",
-    short: "Self-adaptive framework that profiles clinical datasets to pick models for predicting pregnancy complications, starting with preeclampsia.",
-    title: "BADIRA: profile-guided trustworthy survival intelligence for women's health",
-    course: "Senior Project · Effat University · with Jwdee Alamam · supervised by Dr. Naila Marir",
-    categories: ["ai", "data"],
-    summary:
-      "A self-adaptive framework that profiles clinical datasets to guide model and configuration choices for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware risk estimates: how likely a complication is, how far to trust the estimate, and when the risk applies.",
-    tech: ["Survival Analysis", "Healthcare AI", "Explainability", "Calibration"],
-    link: null
   },
   {
     summary:
