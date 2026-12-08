@@ -4,7 +4,7 @@
   PROJECTS
     featured: true  -> shown as a large case study at the top of "Work"
     wide: true      -> card spans the full row
-    parts           -> optional sub-projects shown inside the card: { name, meta, text, highlight, links: [{ label, href }] }
+    parts           -> optional sub-projects shown inside the card: { name, meta, text, highlight, links: [{ label, href }], github }
     result          -> the headline number shown beside a featured project
     categories      -> used by the filter buttons (ids from CATEGORIES)
 
@@ -46,9 +46,9 @@ window.PROJECTS = [
         text: "Bilingual Arabic/English web app showing risk, data reliability and pregnancy-stage timing as three separate readings instead of one opaque score. Pitched at the final stage and received a Certificate of Appreciation.",
         highlight: "Finalist · pitched at the final stage",
         links: [
-          { label: "Try the prototype", href: "https://badira-ai.netlify.app/" },
-          { label: "GitHub", href: "https://github.com/DanaMounayer/Start-Smart-Badira" }
-        ]
+          { label: "Try the prototype", href: "https://badira-ai.netlify.app/" }
+        ],
+        github: "https://github.com/DanaMounayer/Start-Smart-Badira"
       },
       {
         name: "Senior project",
@@ -63,9 +63,9 @@ window.PROJECTS = [
         text: "The NLP layer: extracts preeclampsia risk factors from clinical notes into a Woman Profile, a Missing Information list and a Clinical Summary. Rule-based and weakly supervised strategies compared on 2,357 MTSamples notes.",
         highlight: "95.3% status accuracy · 0.988 missing-info recall",
         links: [
-          { label: "Try the prototype", href: "https://badiravoice.netlify.app" },
-          { label: "GitHub", href: "https://github.com/DanaMounayer/CS4083-Natural-Language-Processing/tree/main/project" }
-        ]
+          { label: "Try the prototype", href: "https://badiravoice.netlify.app" }
+        ],
+        github: "https://github.com/DanaMounayer/CS4083-Natural-Language-Processing/tree/main/project"
       }
     ]
   },

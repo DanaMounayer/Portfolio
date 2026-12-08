@@ -131,9 +131,12 @@
         return '<li class="proj-part"><h4>' + esc(x.name) + '</h4><span class="proj-part-meta">' + esc(x.meta || "") + "</span>" +
           "<p>" + esc(x.text) + "</p>" +
           (x.highlight ? '<p class="proj-highlight">' + esc(x.highlight) + "</p>" : "") +
-          ((x.links || []).length ? '<p class="proj-part-links">' + x.links.map(function (l) {
-            return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>";
-          }).join("") + "</p>" : '<p class="proj-part-links"><span class="repo-none">Private repo</span></p>') +
+          '<div class="proj-part-foot"><p class="proj-part-links">' +
+            ((x.links || []).length ? x.links.map(function (l) {
+              return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>";
+            }).join("") : (x.github ? "" : '<span class="repo-none">Private repo</span>')) + "</p>" +
+            (x.github ? '<a class="icon-link" href="' + esc(x.github) + '" target="_blank" rel="noopener" aria-label="View ' + esc(x.name) + ' on GitHub" title="GitHub">' + GH + "</a>" : "") +
+          "</div>" +
           "</li>";
       }).join("") + "</ul>" : "") +
       '<div class="proj-foot"><ul class="tags">' + (p.tech || []).slice(0, p.tagCount || 2).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
