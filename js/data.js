@@ -30,7 +30,7 @@ window.PROJECTS = [
     meta: "StartSmart Saudi · 2026",
     short: "Bilingual app that flags preeclampsia risk early, showing risk, data reliability and timing as three separate readings.",
     title: "Badira (بادرة): a preeclampsia early-awareness app",
-    course: "StartSmart Saudi University Challenge · Sep–Nov 2026 · with Judy Al-Imam",
+    course: "StartSmart Saudi University Challenge · Sep–Nov 2026 · with Jwdee Alamam",
     categories: ["ai", "web"],
     problem:
       "Preeclampsia is often recognised late, and a single risk score doesn't tell a mother how far to trust it or when to act.",
@@ -179,7 +179,7 @@ window.PROJECTS = [
     meta: "Web Development · 2024",
     short: "Jeddah drive-thru guide with menus, prices, ratings, reviews, search and favourites.",
     title: "On The Go: drive-thru guide for Jeddah",
-    course: "Web Application Development · CS2111 · Fall 2024 · with Judy Al-Imam",
+    course: "Web Application Development · CS2111 · Fall 2024 · with Jwdee Alamam",
     categories: ["web"],
     summary:
       "A guide to Jeddah's drive-thrus with full menus and prices, ratings and reviews. Visitors can search by dish, filter by category, save favourites, post reviews with star ratings and send messages through a validated contact form.",
