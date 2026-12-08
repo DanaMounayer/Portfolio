@@ -434,3 +434,32 @@
   window.addEventListener("scroll", f, { passive: true }); f();
 })();
 
+
+/* scroll reveals and card tilt, used by the data-design looks */
+(function () {
+  var root = document.documentElement;
+  if (!root.hasAttribute("data-design")) return;
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still || !("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  var sel = ".section-head, .about-text, .coursework, .layer, .cert, .exp, .paper, .vol, .contact-intro, .contact-tiles";
+  document.querySelectorAll(sel).forEach(function (el) {
+    var sib = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
+    el.style.setProperty("--d", Math.min(sib, 5) * 0.07 + "s");
+    el.classList.add("rv"); io.observe(el);
+  });
+  var list = document.getElementById("project-list");
+  if (!list || !window.matchMedia("(hover: hover)").matches) return;
+  list.addEventListener("mousemove", function (ev) {
+    var card = ev.target.closest(".proj"); if (!card || card.classList.contains("proj-wide")) return;
+    var r = card.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5;
+    card.classList.add("tilt");
+    card.style.transform = "perspective(900px) rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg) translateY(-4px)";
+  });
+  list.addEventListener("mouseout", function (ev) {
+    var card = ev.target.closest(".proj"); if (!card || card.contains(ev.relatedTarget)) return;
+    card.classList.remove("tilt"); card.style.transform = "";
+  });
+})();
