@@ -27,7 +27,6 @@ window.PROJECTS = [
   {
     name: "Badira (بادرة)",
     wide: true,
-    highlight: "StartSmart finalist · 0.988 missing-info recall",
     meta: "2026 · with Jwdee Alamam",
     short: "Early awareness of preeclampsia risk, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. Badira grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
     title: "Badira (بادرة): early awareness of preeclampsia risk",
