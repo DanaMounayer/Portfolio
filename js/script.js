@@ -131,9 +131,12 @@
         return '<li class="proj-part"><h4>' + esc(x.name) + '</h4><span class="proj-part-meta">' + esc(x.meta || "") + "</span>" +
           "<p>" + esc(x.text) + "</p>" +
           (x.highlight ? '<p class="proj-highlight">' + esc(x.highlight) + "</p>" : "") +
-          ((x.links || []).length ? '<p class="proj-part-links">' + x.links.map(function (l) {
-            return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>";
-          }).join("") + "</p>" : '<p class="proj-part-links"><span class="repo-none">Private repo</span></p>') +
+          '<div class="proj-part-foot"><p class="proj-part-links">' +
+            ((x.links || []).length ? x.links.map(function (l) {
+              return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>";
+            }).join("") : (x.github ? "" : '<span class="repo-none">Private repo</span>')) + "</p>" +
+            (x.github ? '<a class="icon-link" href="' + esc(x.github) + '" target="_blank" rel="noopener" aria-label="View ' + esc(x.name) + ' on GitHub" title="GitHub">' + GH + "</a>" : "") +
+          "</div>" +
           "</li>";
       }).join("") + "</ul>" : "") +
       '<div class="proj-foot"><ul class="tags">' + (p.tech || []).slice(0, p.tagCount || 2).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
@@ -392,8 +395,10 @@
   function draw() {
     x.clearRect(0, 0, W, H);
     var g = x.createLinearGradient(0, 0, W, 0);
-    g.addColorStop(0, "rgba(91,140,255,0)"); g.addColorStop(.3, "rgba(143,180,255,.9)");
-    g.addColorStop(.65, "rgba(180,140,255,.9)"); g.addColorStop(1, "rgba(95,211,218,0)");
+    var cs = getComputedStyle(document.documentElement);
+    var cv = function (n, fb) { return (cs.getPropertyValue(n) || "").trim() || fb; };
+    g.addColorStop(0, "transparent"); g.addColorStop(.3, cv("--g1-light", "#8fb4ff"));
+    g.addColorStop(.65, cv("--g2-light", "#b48cff")); g.addColorStop(1, "transparent");
     x.strokeStyle = g; x.lineWidth = 1.3 * dpr;
     var base = H * (W < 700 * dpr ? .9 : .8);
     for (var k = 0; k < 18; k++) {
@@ -429,3 +434,32 @@
   window.addEventListener("scroll", f, { passive: true }); f();
 })();
 
+
+/* scroll reveals and card tilt, used by the data-design looks */
+(function () {
+  var root = document.documentElement;
+  if (!root.hasAttribute("data-design")) return;
+  var still = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (still || !("IntersectionObserver" in window)) return;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  var sel = ".section-head, .about-text, .coursework, .layer, .cert, .exp, .paper, .vol, .contact-intro, .contact-tiles";
+  document.querySelectorAll(sel).forEach(function (el) {
+    var sib = el.parentNode ? Array.prototype.indexOf.call(el.parentNode.children, el) : 0;
+    el.style.setProperty("--d", Math.min(sib, 5) * 0.07 + "s");
+    el.classList.add("rv"); io.observe(el);
+  });
+  var list = document.getElementById("project-list");
+  if (!list || !window.matchMedia("(hover: hover)").matches) return;
+  list.addEventListener("mousemove", function (ev) {
+    var card = ev.target.closest(".proj"); if (!card || card.classList.contains("proj-wide")) return;
+    var r = card.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width - .5, y = (ev.clientY - r.top) / r.height - .5;
+    card.classList.add("tilt");
+    card.style.transform = "perspective(900px) rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg) translateY(-4px)";
+  });
+  list.addEventListener("mouseout", function (ev) {
+    var card = ev.target.closest(".proj"); if (!card || card.contains(ev.relatedTarget)) return;
+    card.classList.remove("tilt"); card.style.transform = "";
+  });
+})();
