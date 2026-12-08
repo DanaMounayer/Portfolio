@@ -121,12 +121,21 @@
     var titleHtml = p.demo
       ? '<a class="proj-title-link" href="' + esc(p.demo) + '" target="_blank" rel="noopener">' + esc(p.name) + "</a>"
       : esc(p.name);
-    return '<article class="proj cat-' + cat + (p.demo ? " is-live" : "") + '">' +
+    return '<article class="proj cat-' + cat + (p.demo ? " is-live" : "") + (p.wide ? " proj-wide" : "") + '">' +
       '<div class="proj-top"><span class="proj-badge" aria-hidden="true">' + (CAT_ICON[cat] || "") + '</span><span class="proj-cat">' + esc(CAT_LABEL[cat] || "") + "</span>" +
         '<span class="proj-meta">' + esc(p.meta) + "</span></div>" +
       "<h3>" + titleHtml + "</h3>" +
       "<p>" + esc(p.short) + "</p>" +
       (p.highlight ? '<p class="proj-highlight">' + esc(p.highlight) + "</p>" : "") +
+      (p.parts ? '<ul class="proj-parts">' + p.parts.map(function (x) {
+        return '<li class="proj-part"><h4>' + esc(x.name) + '</h4><span class="proj-part-meta">' + esc(x.meta || "") + "</span>" +
+          "<p>" + esc(x.text) + "</p>" +
+          (x.highlight ? '<p class="proj-highlight">' + esc(x.highlight) + "</p>" : "") +
+          ((x.links || []).length ? '<p class="proj-part-links">' + x.links.map(function (l) {
+            return '<a href="' + esc(l.href) + '" target="_blank" rel="noopener">' + esc(l.label) + "</a>";
+          }).join("") + "</p>" : '<p class="proj-part-links"><span class="repo-none">Private repo</span></p>') +
+          "</li>";
+      }).join("") + "</ul>" : "") +
       '<div class="proj-foot"><ul class="tags">' + (p.tech || []).slice(0, p.tagCount || 2).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
         '<div class="proj-icons">' + icons + "</div></div>" +
       (p.demo || p.photos ? '<div class="proj-actions">' +
@@ -139,7 +148,7 @@
     var q = pState.q.toLowerCase();
     var list = all.filter(function (p) {
       var inCat = pState.cat === "all" || p.categories.indexOf(pState.cat) > -1;
-      var text = [p.name, p.title, p.meta, p.short, p.summary, (p.tech || []).join(" ")].join(" ").toLowerCase();
+      var text = [p.name, p.title, p.meta, p.short, p.summary, (p.tech || []).join(" "), (p.parts || []).map(function (x) { return x.name + " " + x.text; }).join(" ")].join(" ").toLowerCase();
       return inCat && (!q || text.indexOf(q) > -1);
     });
     listEl.innerHTML = list.length ? list.map(projCard).join("")

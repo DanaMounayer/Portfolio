@@ -408,6 +408,20 @@ nav a[aria-current="true"] { color: var(--on-accent); }
 }
 .proj-photos:hover { border-color: currentColor; }
 .projects-dark .proj-photos { color: #e8eefb; border-color: rgba(255,255,255,.22); }
+/* a project with sub-parts spans the whole row */
+.proj-wide { grid-column: 1 / -1; }
+.proj-parts { list-style: none; padding: 0; margin: .3rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; position: relative; z-index: 1; }
+.proj-part { display: flex; flex-direction: column; gap: .45rem; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; background: color-mix(in srgb, var(--cat) 6%, transparent); }
+.proj-part h4 { font-size: 1.02rem; font-weight: 600; }
+.proj-part-meta { font-size: var(--step--1); color: var(--muted); }
+.proj .proj-part p:not(.proj-highlight) { font-size: .92rem; line-height: 1.5; flex: 1; }
+.proj-part-links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+.proj-part-links a { font-weight: 600; font-size: .9rem; color: var(--cat); padding: .25rem 0; }
+.projects-dark .proj-part { border-color: rgba(255,255,255,.14); }
+.projects-dark .proj-part h4 { color: #fff; }
+.projects-dark .proj .proj-part p:not(.proj-highlight) { color: #c9d4ea; }
+.projects-dark .proj-part-meta { color: #9fb0cf; }
+@media (max-width: 960px) { .proj-parts { grid-template-columns: 1fr; } }
 @media (max-width: 960px) { .proj-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) { .proj-grid { grid-template-columns: 1fr; } }
 
