@@ -52,7 +52,7 @@ window.PROJECTS = [
     meta: "Natural Language Processing · 2026",
     short: "Turns clinical notes into a structured preeclampsia risk profile, a missing-information list and a clinical summary.",
     title: "BADIRA Voice: extracting preeclampsia risk factors from clinical notes",
-    course: "Natural Language Processing · CS4083 · Fall 2026 · with Jwdee Al Amam",
+    course: "Natural Language Processing · CS4083 · Fall 2026 · with Jwdee Alamam",
     categories: ["ai", "web"],
     summary:
       "The NLP layer of BADIRA. On 2,357 MTSamples notes I compared a rule-based pipeline (negation, uncertainty, family history, time and spoken numbers) with logistic-regression classifiers trained on its weak labels, testing bag-of-words, TF-IDF, Word2Vec, GloVe and LDA topic features. Against human labels: 95.3% status accuracy and 0.988 recall on missing information.",
@@ -67,7 +67,7 @@ window.PROJECTS = [
     meta: "Deep Learning · 2026",
     short: "Adaptive tiny deep learning that predicts desalination freshwater output, escalating to a larger LSTM only when uncertain.",
     title: "LABEEB: adaptive tiny deep learning for smart water desalination",
-    course: "Deep Learning · CS4085 · Fall 2026 · with Jwdee Al Amam",
+    course: "Deep Learning · CS4085 · Fall 2026 · with Jwdee Alamam",
     categories: ["ai"],
     summary:
       "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset.",
@@ -80,7 +80,7 @@ window.PROJECTS = [
     meta: "Senior Project · 2026",
     short: "Self-adaptive framework that profiles clinical datasets to pick models for predicting pregnancy complications, starting with preeclampsia.",
     title: "BADIRA: profile-guided trustworthy survival intelligence for women's health",
-    course: "Senior Project · Effat University · with Jwdee Al Amam · supervised by Dr. Naila Marir",
+    course: "Senior Project · Effat University · with Jwdee Alamam · supervised by Dr. Naila Marir",
     categories: ["ai", "data"],
     summary:
       "A self-adaptive framework that profiles clinical datasets to guide model and configuration choices for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware risk estimates: how likely a complication is, how far to trust the estimate, and when the risk applies.",
@@ -196,14 +196,14 @@ window.PAPERS = [
     course: "Natural Language Processing · CS4083", term: "Fall 2026",
     title: "BADIRA Voice: extracting preeclampsia risk factors from general clinical notes",
     finding: "Rule-based and weakly supervised extraction on MTSamples notes reached 95.3% status accuracy against human labels and caught 98.8% of missing information.",
-    authors: "with Jwdee Al Amam",
+    authors: "with Jwdee Alamam",
     image: "images/papers/badira-voice.webp", file: "papers/badira-voice-clinical-nlp.pdf"
   },
   {
     course: "Machine Learning · CS4082", term: "Spring 2026",
     title: "Early prediction of preeclampsia using multi-source maternal health data",
     finding: "Eight classifiers stress-tested under imbalance, label noise and drift. Random Forest reached 84.7% accuracy and AUC 0.951.",
-    authors: "with Sedra Al Jundi and Jwdee Al Amam",
+    authors: "with Sedra Al Jundi and Jwdee Alamam",
     image: "images/papers/preeclampsia.webp", file: "papers/early-prediction-of-preeclampsia.pdf"
   },
   {
@@ -217,7 +217,7 @@ window.PAPERS = [
     course: "Data Science · CS3072", term: "Spring 2026",
     title: "Data-driven analysis of EEG signals for epileptic seizure detection",
     finding: "EEG recordings reframed as seizure vs. non-seizure classification. Random Forest detected seizures with 97.4% accuracy.",
-    authors: "with Jwdee Al Amam",
+    authors: "with Jwdee Alamam",
     image: "images/papers/eeg-seizure.webp", file: "papers/eeg-seizure-detection.pdf"
   },
   {
