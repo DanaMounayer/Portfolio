@@ -47,6 +47,47 @@ window.PROJECTS = [
     link: "https://github.com/DanaMounayer/Start-Smart-Badira"
   },
   {
+    name: "BADIRA Voice",
+    highlight: "0.988 missing-info recall · 95.3% status accuracy",
+    meta: "Natural Language Processing · 2026",
+    short: "Turns clinical notes into a structured preeclampsia risk profile, a missing-information list and a clinical summary.",
+    title: "BADIRA Voice: extracting preeclampsia risk factors from clinical notes",
+    course: "Natural Language Processing · CS4083 · Fall 2026 · with Jwdee Al Amam",
+    categories: ["ai", "web"],
+    summary:
+      "The NLP layer of BADIRA. On 2,357 MTSamples notes I compared a rule-based pipeline (negation, uncertainty, family history, time and spoken numbers) with logistic-regression classifiers trained on its weak labels, testing bag-of-words, TF-IDF, Word2Vec, GloVe and LDA topic features. Against human labels: 95.3% status accuracy and 0.988 recall on missing information.",
+    tech: ["NLP", "Python", "scikit-learn", "Information Extraction", "Negation Detection", "Word Embeddings"],
+    link: "https://github.com/DanaMounayer/CS4083-Natural-Language-Processing/tree/main/project",
+    demo: "https://badiravoice.netlify.app",
+    demoLabel: "Try the prototype"
+  },
+  {
+    name: "LABEEB (لبيب)",
+    highlight: "Small model first, larger model when unsure",
+    meta: "Deep Learning · 2026",
+    short: "Adaptive tiny deep learning that predicts desalination freshwater output, escalating to a larger LSTM only when uncertain.",
+    title: "LABEEB: adaptive tiny deep learning for smart water desalination",
+    course: "Deep Learning · CS4085 · Fall 2026 · with Jwdee Al Amam",
+    categories: ["ai"],
+    summary:
+      "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset.",
+    tech: ["PyTorch", "LSTM", "Knowledge Distillation", "MC Dropout", "TinyDL"],
+    link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project"
+  },
+  {
+    name: "BADIRA Senior Project",
+    highlight: "Risk × Reliability × Time",
+    meta: "Senior Project · 2026",
+    short: "Self-adaptive framework that profiles clinical datasets to pick models for predicting pregnancy complications, starting with preeclampsia.",
+    title: "BADIRA: profile-guided trustworthy survival intelligence for women's health",
+    course: "Senior Project · Effat University · with Jwdee Al Amam · supervised by Dr. Naila Marir",
+    categories: ["ai", "data"],
+    summary:
+      "A self-adaptive framework that profiles clinical datasets to guide model and configuration choices for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware risk estimates: how likely a complication is, how far to trust the estimate, and when the risk applies.",
+    tech: ["Survival Analysis", "Healthcare AI", "Explainability", "Calibration"],
+    link: null
+  },
+  {
     summary:
       "Trained and compared eight classifiers across three clinical datasets, stress-tested under class imbalance, label noise and feature drift. Random Forest was the most robust, with 84.7% accuracy and AUC 0.951.",
     name: "Preeclampsia Risk Prediction",
@@ -152,6 +193,13 @@ window.PROJECTS = [
 /* Research papers. "image" is a figure from the paper; "file" is the PDF in /papers. */
 window.PAPERS = [
   {
+    course: "Natural Language Processing · CS4083", term: "Fall 2026",
+    title: "BADIRA Voice: extracting preeclampsia risk factors from general clinical notes",
+    finding: "Rule-based and weakly supervised extraction on MTSamples notes reached 95.3% status accuracy against human labels and caught 98.8% of missing information.",
+    authors: "with Jwdee Al Amam",
+    image: "images/papers/badira-voice.webp", file: "papers/badira-voice-clinical-nlp.pdf"
+  },
+  {
     course: "Machine Learning · CS4082", term: "Spring 2026",
     title: "Early prediction of preeclampsia using multi-source maternal health data",
     finding: "Eight classifiers stress-tested under imbalance, label noise and drift. Random Forest reached 84.7% accuracy and AUC 0.951.",
@@ -184,8 +232,8 @@ window.PAPERS = [
 /* Skills are drawn as a small neural network: each group is one layer. */
 window.SKILLS = [
   { layer: "Input", group: "Languages", items: ["Python", "C++", "Java", "JavaScript", "SQL", "PHP"] },
-  { layer: "Hidden", group: "Machine learning & data", items: ["scikit-learn", "XGBoost", "Feature engineering", "Ensembles", "PySpark", "Kafka", "Pandas & NumPy"] },
-  { layer: "Hidden", group: "Deep learning & generative AI", items: ["PyTorch", "TensorFlow", "Keras", "Transfer learning", "Hugging Face", "LangChain & RAG", "LLM fine-tuning"] },
+  { layer: "Hidden", group: "Machine learning & data", items: ["scikit-learn", "XGBoost", "Feature engineering", "Ensembles", "PySpark", "Hadoop & HDFS", "Kafka", "Pandas & NumPy"] },
+  { layer: "Hidden", group: "Deep learning, NLP & generative AI", items: ["PyTorch", "TensorFlow", "Keras", "Transfer learning", "LSTMs", "NLTK & spaCy", "Hugging Face", "LangChain & RAG", "LLM fine-tuning"] },
   { layer: "Output", group: "Building & tools", items: ["HTML & CSS", "Bootstrap", "Git & GitHub", "Jupyter & Colab", "Claude Code", "Packet Tracer"] }
 ];
 
