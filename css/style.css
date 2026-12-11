@@ -382,7 +382,7 @@ nav a[aria-current="true"] { color: var(--on-accent); }
 }
 .proj-highlight::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--cat); flex: none; }
 .proj-foot { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding-top: .8rem; border-top: 1px solid var(--line); margin-top: .2rem; position: relative; z-index: 1; }
-.proj-foot .tags { margin: 0; flex-wrap: nowrap; overflow: hidden; }
+.proj-foot .tags { margin: 0; flex-wrap: wrap; }
 .proj-foot .tags li { white-space: nowrap; }
 .proj-icons { display: flex; gap: .4rem; flex: none; }
 .icon-link {
