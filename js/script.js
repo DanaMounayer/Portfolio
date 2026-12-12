@@ -324,21 +324,11 @@
   var certs = window.CERTIFICATES || [];
   var certGrid = $("#cert-grid");
   var certFilters = $("#cert-filters");
-  var LIMIT = 12;
-  var cState = { group: "all", all: false };
-
+  /* One horizontal shelf per group; filters aren't needed. */
+  certFilters.hidden = true;
   var groups = (window.CERT_GROUPS || []).filter(function (g) {
-    return g.id === "all" || certs.some(function (c) { return c.group === g.id; });
+    return g.id !== "all" && certs.some(function (c) { return c.group === g.id; });
   });
-  if (groups.length > 2) {
-    certFilters.innerHTML = groups.map(function (g) {
-      var n = g.id === "all" ? certs.length : certs.filter(function (c) { return c.group === g.id; }).length;
-      return '<button type="button" class="filter" data-group="' + g.id + '" aria-pressed="' + (g.id === "all") + '">' +
-        esc(g.label) + '<span class="count">' + n + "</span></button>";
-    }).join("");
-  } else {
-    certFilters.hidden = true;
-  }
 
   var ordered = certs.slice().sort(function (a, b) { return (b.featured ? 1 : 0) - (a.featured ? 1 : 0); });
   ordered.forEach(function (c) {
@@ -358,34 +348,38 @@
     } else {
       thumb = '<div class="cert-thumb noimg" aria-hidden="true"><span class="seal">' + esc(c.issuer.charAt(0)) + "</span></div>";
     }
-    return '<article class="cert">' + thumb +
-      '<div class="cert-body">' +
-        '<p class="cert-meta"><span>' + esc(c.kind) + "</span><span>" + esc(c.date) + "</span></p>" +
+    return '<article class="cert-tile">' + thumb +
+      '<div class="cert-tile-body">' +
         "<h3>" + esc(c.title) + "</h3>" +
-        '<p class="cert-issuer">' + esc(c.issuer) + "</p>" +
-        (c.note ? '<p class="cert-note">' + esc(c.note) + "</p>" : "") +
-        (c.verify ? '<a class="cert-verify" href="' + esc(c.verify) + '" target="_blank" rel="noopener">Verify certificate</a>' : "") +
+        '<p class="cert-tile-meta"><span>' + esc(c.issuer) + "</span><span>" + esc(c.date) + "</span></p>" +
+        (c.verify ? '<a class="cert-verify" href="' + esc(c.verify) + '" target="_blank" rel="noopener">Verify \u2197</a>' : "") +
       "</div></article>";
   };
-  var renderCerts = function () {
-    var list = ordered.filter(function (c) { return cState.group === "all" || c.group === cState.group; });
-    var shown = cState.all ? list : list.slice(0, LIMIT);
-    certGrid.innerHTML = shown.map(certCard).join("") +
-      (list.length > LIMIT
-        ? '<button type="button" class="btn btn-line cert-more" aria-expanded="' + cState.all + '">' +
-          (cState.all ? "Show fewer" : "Show all " + list.length + " certificates") + "</button>"
-        : "");
+  certGrid.innerHTML = groups.map(function (g) {
+    var list = ordered.filter(function (c) { return c.group === g.id; });
+    return '<div class="shelf">' +
+      '<div class="shelf-head"><h3>' + esc(g.label) + '<span class="count">' + list.length + "</span></h3>" +
+        '<div class="shelf-nav"><button type="button" class="shelf-btn" data-dir="-1" aria-label="Scroll ' + esc(g.label) + ' left">\u2039</button>' +
+        '<button type="button" class="shelf-btn" data-dir="1" aria-label="Scroll ' + esc(g.label) + ' right">\u203a</button></div></div>' +
+      '<div class="shelf-track" tabindex="0" aria-label="' + esc(g.label) + '">' + list.map(certCard).join("") + "</div></div>";
+  }).join("");
+  var syncShelf = function (shelf) {
+    var t = $(".shelf-track", shelf), max = t.scrollWidth - t.clientWidth - 2;
+    shelf.classList.toggle("fits", max <= 0);
+    shelf.classList.toggle("at-start", t.scrollLeft <= 2);
+    shelf.classList.toggle("at-end", t.scrollLeft >= max);
   };
-  certFilters.addEventListener("click", function (e) {
-    var b = e.target.closest(".filter"); if (!b) return;
-    cState.group = b.dataset.group; cState.all = false;
-    $$(".filter", certFilters).forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-    renderCerts();
+  $$(".shelf", certGrid).forEach(function (shelf) {
+    $(".shelf-track", shelf).addEventListener("scroll", function () { syncShelf(shelf); }, { passive: true });
+    syncShelf(shelf);
   });
+  window.addEventListener("resize", function () { $$(".shelf", certGrid).forEach(syncShelf); });
   certGrid.addEventListener("click", function (e) {
-    if (e.target.closest(".cert-more")) { cState.all = !cState.all; renderCerts(); }
+    var b = e.target.closest(".shelf-btn"); if (!b) return;
+    var t = $(".shelf-track", b.closest(".shelf"));
+    t.scrollBy({ left: Number(b.dataset.dir) * t.clientWidth * 0.85, behavior: "smooth" });
   });
-  renderCerts();
+
 
   $("#year").textContent = new Date().getFullYear();
 })();
