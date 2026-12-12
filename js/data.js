@@ -196,6 +196,13 @@ window.PAPERS = [
     image: "images/papers/badira-voice.webp", file: "papers/badira-voice-clinical-nlp.pdf"
   },
   {
+    course: "Deep Learning · CS4085", term: "Fall 2026",
+    title: "LABEEB: adaptive tiny deep learning for smart water desalination",
+    finding: "A 15.8× smaller distilled LSTM answers first and calls the larger MC Dropout LSTM only when unsure: within 4.4% of the large model's error, 47% faster and with 74% fewer MACs.",
+    authors: "with Jwdee Alamam",
+    image: "images/papers/labeeb.webp", file: "papers/labeeb-adaptive-tiny-deep-learning.pdf"
+  },
+  {
     course: "Machine Learning · CS4082", term: "Spring 2026",
     title: "Early prediction of preeclampsia using multi-source maternal health data",
     finding: "Eight classifiers stress-tested under imbalance, label noise and drift. Random Forest reached 84.7% accuracy and AUC 0.951.",
