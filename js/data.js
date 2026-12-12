@@ -70,7 +70,7 @@ window.PROJECTS = [
     ]
   },
   {
-    name: "LABEEB (لبيب)",
+    name: "LABEEB",
     highlight: "Small model first, larger model when unsure",
     meta: "Deep Learning · 2026",
     short: "Adaptive tiny deep learning that predicts desalination freshwater output, escalating to a larger LSTM only when uncertain.",
@@ -101,6 +101,7 @@ window.PROJECTS = [
       "Random Forest was the most robust model overall. Blood sugar, systolic blood pressure and hemoglobin came out as the strongest predictors.",
     result: { value: "0.951", label: "AUC, with 84.7% test accuracy" },
     tech: ["Python", "scikit-learn", "XGBoost", "SMOTE", "Pandas", "Matplotlib"],
+    tagCount: 4,
     link: "https://github.com/DanaMounayer/CS4082-Machine-Learning/tree/main/project"
   },
   {
@@ -297,7 +298,7 @@ window.CERTIFICATES = [
     note: "Pitched Badira at the final stage and received a Certificate of Appreciation.",
 image: "images/certs/startsmart-badira-2026.webp?v=2" },
   { group: "competitions", title: "Best Poster: 23rd International Learning and Technology Conference", kind: "Award · Best Poster", issuer: "Effat University & IEEE Western Saudi Arabia Section", date: "Apr 2026", featured: true,
-    note: "Won Best Poster for \"Wearable Seizure Monitoring Software for Intelligent Alerting and Reporting\" at ILTC 2026, Effat University, Jeddah.",
+    note: "Won Best Poster for \"Wearable Seizure Monitoring Software for Intelligent Alerting and Reporting\".",
     image: "images/certs/iltc-2026-best-poster.webp" },
   { group: "honors", title: "President's List 2025–2026", kind: "Academic honor", issuer: "Effat University", date: "Sep 2026", image: "images/certs/presidents-list-2025-2026.webp?v=2", featured: true },
   { group: "honors", title: "Dean's List 2024–2025", kind: "Academic honor", issuer: "Effat University", date: "Oct 2025", image: "images/certs/deans-list-2024-2025.webp?v=4" },
@@ -325,7 +326,7 @@ window.EXPERIENCE = [
     role: "Member",
     org: "Wadi Jeddah Student Club, Wadi Jeddah Innovation Hub",
     logo: "images/logos/wadi-jeddah.webp",
-    text: "Accepted as a member of the student club of Wadi Jeddah, the innovation hub powered by King Abdulaziz University.",
+    text: "A member of the student club of Wadi Jeddah, the innovation hub powered by King Abdulaziz University.",
     images: [
       { src: "images/experience/wadi-jeddah-membership-card.webp", caption: "Wadi Jeddah Student Club membership card" },
       { src: "images/experience/wadi-jeddah-acceptance.webp", caption: "Wadi Jeddah Student Club acceptance" }
