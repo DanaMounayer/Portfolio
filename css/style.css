@@ -486,33 +486,57 @@ nav a[aria-current="true"] { color: var(--on-accent); }
 .vol-cause { color: var(--muted); font-size: var(--step--1); margin-bottom: .3rem; }
 
 /* ---------- Research ---------- */
-.papers { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
-.paper {
-  display: flex; flex-direction: column; overflow: hidden;
-  background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow-sm);
-  transition: transform .25s, box-shadow .25s;
+/* compact tiles: figure + title; hover, focus or the + button reveals the summary */
+.papers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.tile {
+  position: relative; height: 230px; overflow: hidden; border-radius: 16px;
+  background: #fff; border: 1px solid var(--line); box-shadow: var(--shadow-sm);
 }
-.paper:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
-.paper-figure {
-  position: relative; display: block; aspect-ratio: 16 / 9;
-  background: #f1f4f9; border-bottom: 1px solid var(--line); overflow: hidden;
+.tile-fig { position: absolute; inset: 0 0 auto; height: 62%; display: block; }
+.tile-fig img { width: 100%; height: 100%; object-fit: contain; padding: .8rem; transition: transform .4s; }
+.tile-face {
+  position: absolute; inset: auto 0 0; padding: .85rem 3.2rem .95rem 1rem; background: var(--surface);
+  border-top: 1px solid var(--line);
 }
-.paper-figure img {
-  position: absolute; inset: 1.1rem; width: calc(100% - 2.2rem); height: calc(100% - 2.2rem);
-  object-fit: contain; transition: transform .4s;
+.tile-meta { font-size: .8rem; font-weight: 600; color: var(--muted); }
+.tile-face h3 { font-size: 1rem; font-weight: 600; line-height: 1.28; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tile-toggle {
+  position: absolute; right: .8rem; bottom: .9rem; z-index: 3; width: 2rem; height: 2rem; border-radius: 50%;
+  border: 0; background: var(--navy); color: var(--on-accent); font-size: 1.3rem; line-height: 1; cursor: pointer;
+  transition: transform .3s;
 }
-.paper:hover .paper-figure img { transform: scale(1.03); }
-.paper-body { padding: 1.4rem 1.6rem 1.6rem; display: flex; flex-direction: column; gap: .6rem; flex: 1; }
-.paper-meta { display: flex; justify-content: space-between; gap: 1rem; font-size: var(--step--1); font-weight: 600; color: var(--muted); }
-.paper h3 { font-size: var(--step-1); font-weight: 600; line-height: 1.25; }
-.paper-body > p:not(.paper-meta) { color: var(--ink); }
-.paper-authors { color: var(--muted) !important; font-size: var(--step--1); }
-.paper .repo-link { margin-top: auto; padding-top: .4rem; }
-/* the first paper spans the full row, figure beside text */
-.paper-lead { grid-column: 1 / -1; flex-direction: row; }
-.paper-lead .paper-figure { flex: 1.15; aspect-ratio: auto; min-height: 300px; border-bottom: 0; border-right: 1px solid var(--line); }
-.paper-lead .paper-body { flex: 1; padding: 2rem; justify-content: center; }
-.paper-lead h3 { font-size: var(--step-2); }
+.tile-back {
+  position: absolute; inset: 0; z-index: 2; padding: 1.1rem 1.1rem 1rem; display: flex; flex-direction: column; gap: .45rem;
+  background: var(--contact-bg); color: #fff; transform: translateY(101%); transition: transform .4s cubic-bezier(.2,.8,.2,1);
+}
+.tile-stat { font-size: .85rem; opacity: .9; }
+.tile-stat strong { font-family: var(--display); font-weight: 500; font-size: 1.6rem; line-height: 1; letter-spacing: -.02em; }
+.tile-back p:not(.tile-stat) { font-size: .92rem; line-height: 1.4; }
+.tile-authors { opacity: .75; font-size: .82rem !important; }
+.tile-pdf { margin-top: auto; color: #fff; font-weight: 700; font-size: .9rem; }
+.tile.open .tile-back { transform: none; }
+.tile.open .tile-toggle { transform: rotate(45deg); background: #fff; color: var(--navy); top: .8rem; bottom: auto; }
+@media (hover: hover) and (min-width: 601px) {
+  .tile:hover .tile-back, .tile:focus-within .tile-back { transform: none; }
+  .tile:hover .tile-toggle, .tile:focus-within .tile-toggle { opacity: 0; }
+}
+@media (max-width: 960px) { .papers { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) {
+  .papers { grid-template-columns: 1fr; gap: .75rem; }
+  .tile { height: auto; min-height: 104px; display: grid; grid-template-columns: 96px 1fr; }
+  .tile-fig { position: static; height: auto; border-right: 1px solid var(--line); }
+  .tile-fig img { padding: .45rem; }
+  .tile-face { position: static; border-top: 0; display: flex; flex-direction: column; justify-content: center; gap: .15rem; padding: .7rem 3.1rem .7rem .85rem; }
+  .tile-meta { font-size: .76rem; }
+  .tile-face h3 { -webkit-line-clamp: 3; font-size: .95rem; }
+  .tile-toggle { top: 50%; bottom: auto; margin-top: -1rem; }
+  .tile.open { display: block; }
+  .tile.open .tile-back { position: relative; transform: none; }
+  .tile.open .tile-fig, .tile.open .tile-face { display: none; }
+  .tile.open .tile-toggle { margin-top: 0; }
+}
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
 /* ---------- Certificates ---------- */
 #cert-filters { margin-bottom: 1.5rem; }
@@ -669,8 +693,6 @@ button.cert-thumb.stack:hover .s3 { transform: translateX(6%) rotate(12deg); }
 }
 
 @media (max-width: 960px) {
-  .paper-lead { flex-direction: column; }
-  .paper-lead .paper-figure { aspect-ratio: 16 / 9; min-height: 0; border-right: 0; border-bottom: 1px solid var(--line); }
   .volunteer-grid { grid-template-columns: 1fr 1fr; }
   .case { grid-template-columns: 1fr; }
   .case-side { border-left: 0; border-top: 1px solid var(--line); padding: 1.5rem 0 0; flex-direction: row; align-items: end; }
@@ -692,7 +714,7 @@ button.cert-thumb.stack:hover .s3 { transform: translateX(6%) rotate(12deg); }
 }
 
 @media (max-width: 600px) {
-  .papers, .volunteer-grid { grid-template-columns: 1fr; }
+  .volunteer-grid { grid-template-columns: 1fr; }
   .about-facts div { grid-template-columns: 1fr; gap: .1rem; }
   .case-side { flex-direction: column; align-items: start; }
   .footer-row { flex-direction: column; }

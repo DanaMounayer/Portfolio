@@ -242,19 +242,28 @@
       "</div></article>";
   }).join("");
 
-  /* ---------- Papers ---------- */
-  $("#papers").innerHTML = (window.PAPERS || []).map(function (p, k) {
-    return '<article class="paper' + "" + '">' +
-      '<a class="paper-figure" href="' + esc(p.file) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' +
-        '<img src="' + esc(p.image) + '" alt="" loading="lazy"></a>' +
-      '<div class="paper-body">' +
-        '<p class="paper-meta"><span>' + esc(p.course) + "</span><span>" + esc(p.term) + "</span></p>" +
-        "<h3>" + esc(p.title) + "</h3>" +
+  /* ---------- Papers: compact tiles; hover (or tap +) reveals the summary ---------- */
+  var papersBox = $("#papers");
+  papersBox.innerHTML = (window.PAPERS || []).map(function (p) {
+    var area = p.course.split(" · ")[0];
+    return '<article class="tile">' +
+      '<span class="tile-fig"><img src="' + esc(p.image) + '" alt="" loading="lazy"></span>' +
+      '<div class="tile-face"><p class="tile-meta">' + esc(area) + " · " + esc(p.term) + "</p>" +
+        "<h3>" + esc(p.title) + "</h3></div>" +
+      '<button class="tile-toggle" type="button" aria-expanded="false">' +
+        '<span class="sr-only">Show summary: ' + esc(p.title) + '</span><span aria-hidden="true">+</span></button>' +
+      '<div class="tile-back">' +
+        (p.stat ? '<p class="tile-stat"><strong>' + esc(p.stat.value) + "</strong> " + esc(p.stat.label) + "</p>" : "") +
         "<p>" + esc(p.finding) + "</p>" +
-        (p.authors ? '<p class="paper-authors">' + esc(p.authors) + "</p>" : "") +
-        '<a class="repo-link" href="' + esc(p.file) + '" target="_blank" rel="noopener">Read the paper (PDF)</a>' +
+        (p.authors ? '<p class="tile-authors">' + esc(p.course) + " · " + esc(p.authors) + "</p>" : "") +
+        '<a class="tile-pdf" href="' + esc(p.file) + '" target="_blank" rel="noopener">Read the paper (PDF)</a>' +
       "</div></article>";
   }).join("");
+  papersBox.addEventListener("click", function (e) {
+    var b = e.target.closest(".tile-toggle"); if (!b) return;
+    var t = b.closest(".tile"), open = !t.classList.contains("open");
+    t.classList.toggle("open", open); b.setAttribute("aria-expanded", String(open));
+  });
 
   /* ---------- Skills: a small neural network ---------- */
   var layers = window.SKILLS || [];
