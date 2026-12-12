@@ -79,8 +79,8 @@ window.PROJECTS = [
     categories: ["ai"],
     summary:
       "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset.",
-    tech: ["Python", "PyTorch", "LSTM", "MC Dropout", "Knowledge Distillation", "TinyDL", "Google Colab", "ptflops", "Pandas", "Matplotlib"],
-    tagCount: 10,
+    tech: ["PyTorch", "LSTM", "MC Dropout", "Knowledge Distillation", "TinyDL", "Matplotlib"],
+    tagCount: 6,
     link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project"
   },
   {
