@@ -186,13 +186,14 @@ window.PROJECTS = [
   }
 ];
 
-/* Research papers. "image" is a figure from the paper; "file" is the PDF in /papers. */
+/* Research papers. "stat" is the headline result shown on the tile; "image" is a figure from the paper; "file" is the PDF in /papers. */
 window.PAPERS = [
   {
     course: "Natural Language Processing · CS4083", term: "Fall 2026",
     title: "BADIRA Voice: extracting preeclampsia risk factors from general clinical notes",
     finding: "Rule-based and weakly supervised extraction on MTSamples notes reached 95.3% status accuracy against human labels and caught 98.8% of missing information.",
     authors: "with Jwdee Alamam",
+    stat: { value: "95.3%", label: "status accuracy" },
     image: "images/papers/badira-voice.webp", file: "papers/badira-voice-clinical-nlp.pdf"
   },
   {
@@ -200,6 +201,7 @@ window.PAPERS = [
     title: "LABEEB: adaptive tiny deep learning for smart water desalination",
     finding: "A 15.8× smaller distilled LSTM answers first and calls the larger MC Dropout LSTM only when unsure: within 4.4% of the large model's error, 47% faster and with 74% fewer MACs.",
     authors: "with Jwdee Alamam",
+    stat: { value: "47%", label: "faster, 74% fewer MACs" },
     image: "images/papers/labeeb.webp", file: "papers/labeeb-adaptive-tiny-deep-learning.pdf"
   },
   {
@@ -207,6 +209,7 @@ window.PAPERS = [
     title: "Early prediction of preeclampsia using multi-source maternal health data",
     finding: "Eight classifiers stress-tested under imbalance, label noise and drift. Random Forest reached 84.7% accuracy and AUC 0.951.",
     authors: "with Sedra Al Jundi and Jwdee Alamam",
+    stat: { value: "0.951", label: "AUC, Random Forest" },
     image: "images/papers/preeclampsia.webp", file: "papers/early-prediction-of-preeclampsia.pdf"
   },
   {
@@ -214,6 +217,7 @@ window.PAPERS = [
     title: "Resilient AI pipeline for heart-disease prediction under adversarial big-data conditions",
     finding: "A PySpark and Kafka pipeline across three simulated hospitals: 84.85% accuracy, losing at most 3 points under attack, with federated learning converging in five rounds.",
     authors: "with Sara Imran",
+    stat: { value: "84.85%", label: "accuracy under attack" },
     image: "images/papers/heart-disease.webp", file: "papers/resilient-heart-disease-pipeline.pdf"
   },
   {
@@ -221,6 +225,7 @@ window.PAPERS = [
     title: "Data-driven analysis of EEG signals for epileptic seizure detection",
     finding: "EEG recordings reframed as seizure vs. non-seizure classification. Random Forest detected seizures with 97.4% accuracy.",
     authors: "with Jwdee Alamam",
+    stat: { value: "97.4%", label: "seizure detection" },
     image: "images/papers/eeg-seizure.webp", file: "papers/eeg-seizure-detection.pdf"
   },
   {
@@ -228,6 +233,7 @@ window.PAPERS = [
     title: "AI-powered recycling bin: waste sorting with MobileNetV2",
     finding: "MobileNetV2 transfer learning on TrashNet plus real-world photos sorts waste into five classes, reaching 78.24% accuracy at about 138 images per second.",
     authors: "with Raghad Shamma",
+    stat: { value: "78.24%", label: "accuracy at 138 img/s" },
     image: "images/papers/recycling-bin.webp", file: "papers/ai-recycling-bin-mobilenetv2.pdf"
   }
 ];
