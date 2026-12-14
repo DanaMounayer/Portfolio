@@ -301,7 +301,7 @@ window.CERTIFICATES = [
       { src: "images/certs/effat-ai-clinic-labeeb-2026.webp", caption: "Certificate of Participation: LABEEB, Adaptive Tiny Deep Learning for Smart Water Desalination" },
       { src: "images/certs/effat-ai-clinic-2026-poster.webp", caption: "Effat AI Clinic for Industry, 14 December 2026, Effat University" }
     ] },
-  { group: "competitions", title: "StartSmart Saudi University Challenge: finalist (team Badira)", kind: "Competition · final stage", issuer: "Community Jameel Saudi & Start Smart Saudi", date: "Nov 2026", featured: true,
+  { group: "competitions", title: "StartSmart Saudi University Challenge: finalist", kind: "Competition · final stage", issuer: "Community Jameel Saudi & Start Smart Saudi", date: "Nov 2026", featured: true,
     note: "Pitched Badira at the final stage and received a Certificate of Appreciation.",
 image: "images/certs/startsmart-badira-2026.webp?v=2" },
   { group: "competitions", title: "Best Poster: 23rd International Learning and Technology Conference", kind: "Award · Best Poster", issuer: "Effat University & IEEE Western Saudi Arabia Section", date: "Apr 2026", featured: true,
