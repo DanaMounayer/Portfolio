@@ -576,11 +576,18 @@ button.cert-thumb.stack:hover .s0 { transform: translateX(-6%) rotate(-12deg); }
 button.cert-thumb.stack:hover .s1 { transform: translateX(-2%) rotate(-4deg); }
 button.cert-thumb.stack:hover .s2 { transform: translateX(2%) rotate(4deg); }
 button.cert-thumb.stack:hover .s3 { transform: translateX(6%) rotate(12deg); }
-/* several certificates shown as one cover image with a count */
-.cert-count {
-  position: absolute; left: .6rem; bottom: .6rem; font-size: .75rem; font-weight: 600;
-  color: var(--white); background: rgba(13,26,51,.75); padding: .2rem .55rem; border-radius: 6px;
+/* two certificates in one card: a straight, offset pair */
+.cert-thumb.pair { background: linear-gradient(160deg, var(--paper-2), var(--sky)); }
+.cert-thumb.pair img {
+  position: absolute; width: 62%; height: auto; object-fit: contain;
+  border-radius: 4px; box-shadow: 0 6px 16px rgba(13,26,51,.2);
+  transition: transform .3s cubic-bezier(.2,.7,.2,1);
 }
+.cert-thumb.pair .p0 { left: 7%; top: 7%; }
+.cert-thumb.pair .p1 { left: 31%; top: 24%; }
+button.cert-thumb.pair:hover img { transform: none; }
+button.cert-thumb.pair:hover .p0 { transform: translate(-3%, -3%); }
+button.cert-thumb.pair:hover .p1 { transform: translate(3%, 3%); }
 .cert-note { color: var(--muted); font-size: var(--step--1); }
 
 /* no image yet: a seal built from the issuer's initial */
