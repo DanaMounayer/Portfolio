@@ -53,7 +53,7 @@ window.PROJECTS = [
       {
         name: "Senior project",
         meta: "Effat University · 2026",
-        text: "A self-adaptive framework that profiles clinical datasets to choose models for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware estimates. Supervised by Dr. Naila Marir.",
+        text: "A self-adaptive framework that profiles clinical datasets to choose models for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware estimates. Supervised by Dr. Naila Marir. Exhibited at the Effat AI Clinic for Industry in December 2026.",
         highlight: "Risk × Reliability × Time",
         links: []
       },
@@ -294,6 +294,9 @@ window.CERTIFICATES = [
     date: "Oct 2025", image: "images/certs/nmkkn-ui-trends-2025.webp" },
   { group: "ai", title: "Foundations: Data, Data, Everywhere", kind: "Course", issuer: "Google",
     date: "Sep 2025", verify: "https://coursera.org/verify/W9M9321IR47V", image: "images/certs/google-data-everywhere.webp" },
+  { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition (team Badira)", kind: "Exhibition · participation", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true,
+    note: "Exhibited \"BADIRA: Profile-Guided Trustworthy Survival Intelligence for Women's Health\".",
+    image: "images/certs/effat-ai-clinic-badira-2026.webp" },
   { group: "competitions", title: "StartSmart Saudi University Challenge: finalist (team Badira)", kind: "Competition · final stage", issuer: "Community Jameel Saudi & Start Smart Saudi", date: "Nov 2026", featured: true,
     note: "Pitched Badira at the final stage and received a Certificate of Appreciation.",
 image: "images/certs/startsmart-badira-2026.webp?v=2" },
