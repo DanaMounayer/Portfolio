@@ -298,8 +298,7 @@ window.CERTIFICATES = [
     note: "Exhibited two projects to industry guests: Badira (trustworthy survival intelligence for women's health) and LABEEB (adaptive tiny deep learning for water desalination).",
     images: [
       { src: "images/certs/effat-ai-clinic-badira-2026.webp", caption: "Certificate of Participation: BADIRA, Profile-Guided Trustworthy Survival Intelligence for Women's Health" },
-      { src: "images/certs/effat-ai-clinic-labeeb-2026.webp", caption: "Certificate of Participation: LABEEB, Adaptive Tiny Deep Learning for Smart Water Desalination" },
-      { src: "images/certs/effat-ai-clinic-2026-poster.webp", caption: "Effat AI Clinic for Industry, 14 December 2026, Effat University" }
+      { src: "images/certs/effat-ai-clinic-labeeb-2026.webp", caption: "Certificate of Participation: LABEEB, Adaptive Tiny Deep Learning for Smart Water Desalination" }
     ] },
   { group: "competitions", title: "StartSmart Saudi University Challenge: finalist", kind: "Competition · final stage", issuer: "Community Jameel Saudi & Start Smart Saudi", date: "Nov 2026", featured: true,
     note: "Pitched Badira at the final stage and received a Certificate of Appreciation.",
