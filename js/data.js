@@ -13,6 +13,7 @@
     image   -> optional preview, e.g. "images/certs/ibm-python.webp" (click opens it large)
     verify  -> optional link to the issuer's verification page (e.g. coursera.org/verify/...)
     featured: true -> sorted to the front
+    cover: true -> with several "images", show the first one straight with a count instead of a fanned stack
 */
 
 window.CATEGORIES = [
@@ -294,7 +295,7 @@ window.CERTIFICATES = [
     date: "Oct 2025", image: "images/certs/nmkkn-ui-trends-2025.webp" },
   { group: "ai", title: "Foundations: Data, Data, Everywhere", kind: "Course", issuer: "Google",
     date: "Sep 2025", verify: "https://coursera.org/verify/W9M9321IR47V", image: "images/certs/google-data-everywhere.webp" },
-  { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition", kind: "Exhibition · 2 projects", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true,
+  { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition", kind: "Exhibition · 2 projects", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true, cover: true,
     note: "Exhibited two projects to industry guests: Badira (trustworthy survival intelligence for women's health) and LABEEB (adaptive tiny deep learning for water desalination).",
     images: [
       { src: "images/certs/effat-ai-clinic-badira-2026.webp", caption: "Certificate of Participation: BADIRA, Profile-Guided Trustworthy Survival Intelligence for Women's Health" },

@@ -338,7 +338,11 @@
   });
   var certCard = function (c) {
     var thumb;
-    if (c._list.length > 1) {
+    if (c._list.length > 1 && c.cover) {
+      thumb = '<button type="button" class="cert-thumb" data-gallery="' + c._gallery + '" aria-label="View ' + c._list.length + " certificates: " + esc(c.title) + '">' +
+        '<img src="' + esc(c._list[0].src) + '" alt="" loading="lazy" decoding="async">' +
+        '<span class="cert-count">' + c._list.length + " certificates</span></button>";
+    } else if (c._list.length > 1) {
       thumb = '<button type="button" class="cert-thumb stack" data-gallery="' + c._gallery + '" aria-label="View ' + c._list.length + " images: " + esc(c.title) + '">' +
         c._list.slice(0, 4).map(function (im, k) { return '<img class="s' + k + '" src="' + esc(im.src) + '" alt="" loading="lazy">'; }).join("") +
         "</button>";
