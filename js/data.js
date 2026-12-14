@@ -78,7 +78,7 @@ window.PROJECTS = [
     course: "Deep Learning · CS4085 · Fall 2026 · with Jwdee Alamam",
     categories: ["ai"],
     summary:
-      "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset.",
+      "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset. Exhibited at the Effat AI Clinic for Industry in December 2026.",
     tech: ["PyTorch", "LSTM", "MC Dropout", "Knowledge Distillation", "TinyDL", "Matplotlib"],
     tagCount: 6,
     link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project"
@@ -294,9 +294,13 @@ window.CERTIFICATES = [
     date: "Oct 2025", image: "images/certs/nmkkn-ui-trends-2025.webp" },
   { group: "ai", title: "Foundations: Data, Data, Everywhere", kind: "Course", issuer: "Google",
     date: "Sep 2025", verify: "https://coursera.org/verify/W9M9321IR47V", image: "images/certs/google-data-everywhere.webp" },
-  { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition (team Badira)", kind: "Exhibition · participation", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true,
-    note: "Exhibited \"BADIRA: Profile-Guided Trustworthy Survival Intelligence for Women's Health\".",
-    image: "images/certs/effat-ai-clinic-badira-2026.webp" },
+  { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition", kind: "Exhibition · 2 projects", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true,
+    note: "Exhibited two projects to industry guests: Badira (trustworthy survival intelligence for women's health) and LABEEB (adaptive tiny deep learning for water desalination).",
+    images: [
+      { src: "images/certs/effat-ai-clinic-badira-2026.webp", caption: "Certificate of Participation: BADIRA, Profile-Guided Trustworthy Survival Intelligence for Women's Health" },
+      { src: "images/certs/effat-ai-clinic-labeeb-2026.webp", caption: "Certificate of Participation: LABEEB, Adaptive Tiny Deep Learning for Smart Water Desalination" },
+      { src: "images/certs/effat-ai-clinic-2026-poster.webp", caption: "Effat AI Clinic for Industry, 14 December 2026, Effat University" }
+    ] },
   { group: "competitions", title: "StartSmart Saudi University Challenge: finalist (team Badira)", kind: "Competition · final stage", issuer: "Community Jameel Saudi & Start Smart Saudi", date: "Nov 2026", featured: true,
     note: "Pitched Badira at the final stage and received a Certificate of Appreciation.",
 image: "images/certs/startsmart-badira-2026.webp?v=2" },
