@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@700&family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="css/style.css?v=202612120110" />
+    <link rel="stylesheet" href="css/style.css?v=202612152210" />
     <script>
       (function () {
         var t = null;
@@ -102,20 +102,13 @@
           <div class="about-text">
             <h2>About me</h2>
             <p>
-              I am a senior Artificial Intelligence student at Effat University with a
-              strong foundation in Machine Learning, Deep Learning, Natural Language
-              Processing and Big Data Analytics. I am passionate about turning data into
-              intelligent, practical solutions for real-world problems.
+              I'm a senior Artificial Intelligence student at Effat University who turns
+              data into practical AI, with a focus on healthcare. I work across machine
+              learning, deep learning, NLP and big data.
             </p>
             <p>
-              My projects range from an AI-powered smart recycling bin and a big-data
-              heart-disease pipeline built with PySpark and Kafka, to EEG seizure
-              detection and Badira, which reached the final stage of the StartSmart
-              Saudi University Challenge. Badira is now my senior project, and this
-              semester I built BADIRA Voice, its NLP layer for clinical notes, and
-              LABEEB, an adaptive tiny deep learning system for water desalination. I hold the IBM AI Engineering Professional
-              Certificate, have joined the KAUST Academy AI Specialization for
-              2026–27, and enjoy picking up new tools as the field moves forward.
+              Right now I'm building Badira, my senior project on early awareness of
+              preeclampsia risk, and I've joined the KAUST Academy AI Specialization for 2026–27.
             </p>
             <dl class="about-facts">
               <div><dt>Degree</dt><dd>BSc Artificial Intelligence, 2023–2027</dd></div>
@@ -127,7 +120,8 @@
 
           <div class="coursework">
             <h3>Coursework, semester by semester</h3>
-            <ol id="semesters" class="semesters"></ol>
+            <ol id="semesters" class="semesters collapsed"></ol>
+            <button type="button" class="semesters-toggle" id="semesters-toggle" aria-controls="semesters" aria-expanded="false"></button>
             <p class="course-repos">
               Coursework and projects on GitHub:
               <a href="https://github.com/DanaMounayer/CS4085-Deep-learning" target="_blank" rel="noopener">Deep Learning</a>,
@@ -242,11 +236,6 @@
               <span class="contact-label">GitHub</span>
               <span class="contact-value">DanaMounayer</span>
             </a>
-            <a class="contact-tile" href="tel:+966538522277">
-              <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
-              <span class="contact-label">Phone</span>
-              <span class="contact-value">+966 53 852 2277</span>
-            </a>
             <a class="contact-tile contact-cv" href="CV.pdf?v=202611171520" target="_blank" rel="noopener">
               <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
               <span class="contact-label">Curriculum vitae</span>
@@ -277,6 +266,6 @@
     </dialog>
 
     <script src="js/data.js?v=202612152158"></script>
-    <script src="js/script.js?v=202612120110"></script>
+    <script src="js/script.js?v=202612152210"></script>
   </body>
 </html>
