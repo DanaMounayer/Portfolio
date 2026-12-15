@@ -26,15 +26,15 @@ window.CATEGORIES = [
 
 window.PROJECTS = [
   {
-    name: "Badira (بادرة)",
+    name: "BADIRA: Profile-Guided Trustworthy Survival Intelligence for Women's Health",
     wide: true,
     meta: "2026 · with Jwdee Alamam",
-    short: "Early awareness of preeclampsia risk, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. Badira grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
-    title: "Badira (بادرة): early awareness of preeclampsia risk",
+    short: "Early awareness of preeclampsia risk, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. BADIRA grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
+    title: "BADIRA: Profile-Guided Trustworthy Survival Intelligence for Women's Health",
     course: "StartSmart Saudi · Senior Project · CS4083 NLP · with Jwdee Alamam",
     categories: ["ai", "web", "data"],
     summary:
-      "Badira raises early awareness of preeclampsia among Saudi and Arab women. It began as a bilingual app that reached the StartSmart Saudi final, continues as my senior project, and gained BADIRA Voice, an NLP layer that turns clinical notes into a structured risk profile.",
+      "BADIRA raises early awareness of preeclampsia among Saudi and Arab women. It began as a bilingual app that reached the StartSmart Saudi final, continues as my senior project, and gained BADIRA Voice, an NLP layer that turns clinical notes into a structured risk profile.",
     tech: ["Healthcare AI", "Risk Framework", "NLP", "Arabic / English", "Web App"],
     tagCount: 3,
     link: null,
@@ -296,13 +296,13 @@ window.CERTIFICATES = [
   { group: "ai", title: "Foundations: Data, Data, Everywhere", kind: "Course", issuer: "Google",
     date: "Sep 2025", verify: "https://coursera.org/verify/W9M9321IR47V", image: "images/certs/google-data-everywhere.webp" },
   { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition", kind: "Exhibition · 2 projects", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true, pair: true,
-    note: "Exhibited two projects to industry guests: Badira (trustworthy survival intelligence for women's health) and LABEEB (adaptive tiny deep learning for water desalination).",
+    note: "Exhibited two projects to industry guests: BADIRA (Profile-Guided Trustworthy Survival Intelligence for Women's Health) and LABEEB (adaptive tiny deep learning for water desalination).",
     images: [
       { src: "images/certs/effat-ai-clinic-badira-2026.webp", caption: "Certificate of Participation: BADIRA, Profile-Guided Trustworthy Survival Intelligence for Women's Health" },
       { src: "images/certs/effat-ai-clinic-labeeb-2026.webp", caption: "Certificate of Participation: LABEEB, Adaptive Tiny Deep Learning for Smart Water Desalination" }
     ] },
   { group: "competitions", title: "StartSmart Saudi University Challenge: finalist", kind: "Competition · final stage", issuer: "Community Jameel Saudi & Start Smart Saudi", date: "Nov 2026", featured: true,
-    note: "Pitched Badira at the final stage and received a Certificate of Appreciation.",
+    note: "Pitched BADIRA at the final stage and received a Certificate of Appreciation.",
 image: "images/certs/startsmart-badira-2026.webp?v=2" },
   { group: "competitions", title: "Best Poster: 23rd International Learning and Technology Conference", kind: "Award · Best Poster", issuer: "Effat University & IEEE Western Saudi Arabia Section", date: "Apr 2026", featured: true,
     note: "Won Best Poster for \"Wearable Seizure Monitoring Software for Intelligent Alerting and Reporting\".",
