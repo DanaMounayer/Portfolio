@@ -354,7 +354,7 @@ window.VOLUNTEERING = [
   {
     org: "Effat University",
     cause: "Graduation ceremony",
-    date: "2026",
+    date: "Feb 2026",
     text: "Volunteered at the Effat University graduation ceremony 2026.",
     images: [
       { src: "images/experience/effat-graduation-2026-ceremony.webp", caption: "The Effat University graduation ceremony 2026" },
