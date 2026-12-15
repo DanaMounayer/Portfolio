@@ -326,19 +326,7 @@ window.EXPERIENCE = [
     role: "Artificial Intelligence Specialization",
     org: "KAUST Academy, King Abdullah University of Science and Technology",
     logo: "images/logos/kaust-academy.webp",
-    text: "Accepted into the KAUST Academy AI Specialization for 2026–2027. The online stage covers Introduction to Modern AI, with extra modules in Python and Linear Algebra."
-  },
-  {
-    date: "Nov 2026",
-    role: "Member",
-    org: "Wadi Jeddah Student Club, Wadi Jeddah Innovation Hub",
-    logo: "images/logos/wadi-jeddah.webp",
-    text: "A member of the student club of Wadi Jeddah, the innovation hub powered by King Abdulaziz University.",
-    images: [
-      { src: "images/experience/wadi-jeddah-membership-card.webp", caption: "Wadi Jeddah Student Club membership card" },
-      { src: "images/experience/wadi-jeddah-acceptance.webp", caption: "Wadi Jeddah Student Club acceptance" }
-    ],
-    imagesLabel: "View membership card"
+    text: "Completed the online stage of the KAUST Academy AI Specialization 2026–2027: Introduction to Modern AI, with extra modules in Python and Linear Algebra. Acceptance into the specialization is still pending."
   },
   {
     date: "Summer 2026",
