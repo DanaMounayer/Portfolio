@@ -29,7 +29,7 @@ window.PROJECTS = [
     name: "BADIRA: Profile-Guided Trustworthy Survival Intelligence for Women's Health",
     wide: true,
     meta: "2026 · with Jwdee Alamam",
-    short: "Early awareness of preeclampsia risk, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. BADIRA grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
+    short: "A self-adaptive framework for predicting the risk of pregnancy complications, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. BADIRA grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
     title: "BADIRA: Profile-Guided Trustworthy Survival Intelligence for Women's Health",
     course: "StartSmart Saudi · Senior Project · CS4083 NLP · with Jwdee Alamam",
     categories: ["ai", "web", "data"],
@@ -54,7 +54,7 @@ window.PROJECTS = [
       {
         name: "Senior project",
         meta: "Effat University · 2026",
-        text: "A self-adaptive framework that profiles clinical datasets to choose models for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware estimates. Supervised by Dr. Naila Marir. Exhibited at the Effat AI Clinic for Industry in December 2026.",
+        text: "Profiles clinical datasets to choose the right models for predicting pregnancy complications (preeclampsia first, then preterm birth and gestational diabetes), with calibrated, explainable, reliability-aware estimates. Supervised by Dr. Naila Marir. Exhibited at the Effat AI Clinic for Industry in December 2026.",
         highlight: "Risk × Reliability × Time",
         links: []
       },
