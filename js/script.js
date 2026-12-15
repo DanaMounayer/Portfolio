@@ -169,12 +169,25 @@
   searchEl.addEventListener("input", function () { pState.q = searchEl.value.trim(); renderProjects(); });
 
   /* ---------- Coursework timeline ---------- */
-  $("#semesters").innerHTML = (window.SEMESTERS || []).map(function (s) {
-    return '<li class="semester' + (s.now ? " now" : "") + '">' +
+  var sems = window.SEMESTERS || [], SHOWN = 2;
+  $("#semesters").innerHTML = sems.map(function (s, k) {
+    return '<li class="semester' + (s.now ? " now" : "") + (k < sems.length - SHOWN ? " older" : "") + '">' +
       '<p class="semester-term">' + esc(s.term) + (s.now ? "<em>Now</em>" : "") + "</p>" +
       '<p class="semester-courses">' + s.courses.map(esc).join(", ") + "</p>" +
     "</li>";
   }).join("");
+  (function () {
+    var list = $("#semesters"), btn = $("#semesters-toggle");
+    if (!btn) return;
+    if (sems.length <= SHOWN) { btn.hidden = true; list.classList.remove("collapsed"); return; }
+    var set = function (open) {
+      list.classList.toggle("collapsed", !open);
+      btn.setAttribute("aria-expanded", String(open));
+      btn.textContent = open ? "Show fewer semesters" : "Show all " + sems.length + " semesters";
+    };
+    btn.addEventListener("click", function () { set(list.classList.contains("collapsed")); });
+    set(false);
+  })();
 
   /* ---------- Image viewer (shared by certificates and volunteering) ---------- */
   var box = $("#lightbox");
