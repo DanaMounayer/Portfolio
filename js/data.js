@@ -352,6 +352,16 @@ window.EXPERIENCE = [
 /* Volunteering cards. The first image is the cover; all images open in the viewer. */
 window.VOLUNTEERING = [
   {
+    org: "Effat University",
+    cause: "Graduation ceremony",
+    date: "2026",
+    text: "Volunteered at the Effat University graduation ceremony 2026.",
+    images: [
+      { src: "images/experience/effat-graduation-2026-ceremony.webp", caption: "The Effat University graduation ceremony 2026" },
+      { src: "images/experience/effat-graduation-2026-venue.webp", caption: "The ceremony venue before guests arrived" }
+    ]
+  },
+  {
     org: "Help Center Company",
     cause: "Children",
     date: "Dec 2025",
@@ -372,7 +382,6 @@ window.VOLUNTEERING = [
     org: "Joy of Youth",
     cause: "Ramadan iftar campaign",
     date: "Mar 2025",
-    hours: "4 hours",
     text: "Distributed iftar meals in the 2025 Ramadan campaign.",
     images: [
       { src: "images/experience/joy-of-youth.webp", caption: "Joy of Youth volunteers" },
@@ -383,7 +392,6 @@ window.VOLUNTEERING = [
     org: "Mawakeb Alajer Endowment",
     cause: "Ramadan food baskets",
     date: "Mar 2025",
-    hours: "4h 40m",
     text: "Prepared Ramadan food baskets (أرزاق رمضان) at the endowment's headquarters.",
     images: [{ src: "images/certs/mawakeb-alajer-arzaq-2025.webp", caption: "Mawakeb Alajer volunteer certificate" }]
   }
