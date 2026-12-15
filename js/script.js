@@ -121,7 +121,10 @@
     var titleHtml = p.demo
       ? '<a class="proj-title-link" href="' + esc(p.demo) + '" target="_blank" rel="noopener">' + esc(p.name) + "</a>"
       : esc(p.name);
-    return '<article class="proj cat-' + cat + (p.demo ? " is-live" : "") + (p.wide ? " proj-wide" : "") + '">' +
+    var cover = p.image
+      ? '<div class="proj-cover fit-' + esc(p.imageFit || "cover") + '"><img src="' + esc(p.image) + '" alt="' + esc(p.imageAlt || "") + '" loading="lazy"></div>'
+      : '<div class="proj-cover drawn" aria-hidden="true"><span class="proj-cover-icon">' + (CAT_ICON[cat] || "") + '</span><span class="proj-cover-name">' + esc(p.name) + "</span></div>";
+    return '<article class="proj cat-' + cat + (p.demo ? " is-live" : "") + (p.wide ? " proj-wide" : "") + '">' + cover +
       '<div class="proj-top"><span class="proj-badge" aria-hidden="true">' + (CAT_ICON[cat] || "") + '</span><span class="proj-cat">' + esc(CAT_LABEL[cat] || "") + "</span>" +
         '<span class="proj-meta">' + esc(p.meta) + "</span></div>" +
       "<h3>" + titleHtml + "</h3>" +

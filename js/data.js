@@ -4,6 +4,7 @@
   PROJECTS
     featured: true  -> shown as a large case study at the top of "Work"
     wide: true      -> card spans the full row
+    image           -> optional cover picture; imageFit "cover" (photos) or "contain" (charts). Without one the card shows a drawn cover.
     parts           -> optional sub-projects shown inside the card: { name, meta, text, highlight, links: [{ label, href }], github }
     result          -> the headline number shown beside a featured project
     categories      -> used by the filter buttons (ids from CATEGORIES)
@@ -27,6 +28,7 @@ window.CATEGORIES = [
 window.PROJECTS = [
   {
     name: "Badira (بادرة)",
+    image: "images/experience/startsmart-final-2026.webp", imageFit: "cover", imageAlt: "The Badira team with finalists at the StartSmart final",
     wide: true,
     meta: "2026 · with Jwdee Alamam",
     short: "Early awareness of preeclampsia risk, built around Risk × Reliability × Time: how likely a complication is, how far to trust that estimate, and when it applies. Badira grew from a competition app into my senior project, with an NLP layer built in my NLP course.",
@@ -72,6 +74,7 @@ window.PROJECTS = [
   },
   {
     name: "LABEEB",
+    image: "images/papers/labeeb.webp", imageFit: "contain", imageAlt: "Chart from the LABEEB project",
     highlight: "Small model first, larger model when unsure",
     meta: "Deep Learning · 2026",
     short: "Adaptive tiny deep learning that predicts desalination freshwater output, escalating to a larger LSTM only when uncertain.",
@@ -88,6 +91,7 @@ window.PROJECTS = [
     summary:
       "Trained and compared eight classifiers across three clinical datasets, stress-tested under class imbalance, label noise and feature drift. Random Forest was the most robust, with 84.7% accuracy and AUC 0.951.",
     name: "Preeclampsia Risk Prediction",
+    image: "images/papers/preeclampsia.webp", imageFit: "contain", imageAlt: "Model comparison chart from the preeclampsia project",
     highlight: "AUC 0.951 · 84.7% accuracy",
     meta: "Machine Learning · 2026",
     short: "Eight classifiers stress-tested under imbalance, label noise and drift. Random Forest reached AUC 0.951.",
@@ -109,6 +113,7 @@ window.PROJECTS = [
     summary:
       "A PySpark and Kafka pipeline that simulates three hospitals and trains with federated learning, so no patient data leaves a hospital. 84.85% accuracy on clean data, losing at most 3 points under noise, label poisoning and missing values.",
     name: "Resilient Heart-Disease Pipeline",
+    image: "images/papers/heart-disease.webp", imageFit: "contain", imageAlt: "Accuracy under adversarial conditions",
     highlight: "84.85% accuracy · federated",
     meta: "Big Data Analytics · 2026",
     short: "PySpark + Kafka pipeline across three simulated hospitals with federated learning. 84.85% accuracy, robust under attack.",
@@ -129,6 +134,7 @@ window.PROJECTS = [
     summary:
       "Transfer learning on MobileNetV2 to sort waste into plastic, paper, glass, metal and general trash in real time, trained on TrashNet plus real-world photos.",
     name: "AI Smart Recycling Bin",
+    image: "images/papers/recycling-bin.webp", imageFit: "contain", imageAlt: "Figure from the recycling bin paper",
     highlight: "5 waste classes · real time",
     meta: "Artificial Intelligence · 2025",
     short: "MobileNetV2 sorts waste into five classes in real time, trained on TrashNet plus real-world photos.",
