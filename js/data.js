@@ -329,6 +329,18 @@ window.EXPERIENCE = [
     text: "Completed the online stage of the KAUST Academy AI Specialization 2026–2027: Introduction to Modern AI, with extra modules in Python and Linear Algebra. Acceptance into the specialization is still pending."
   },
   {
+    date: "Nov 2026",
+    role: "Active member",
+    org: "Wadi Jeddah Student Club, Wadi Jeddah Innovation Hub",
+    logo: "images/logos/wadi-jeddah.webp",
+    text: "An active member of the student club of Wadi Jeddah, the innovation hub powered by King Abdulaziz University.",
+    images: [
+      { src: "images/experience/wadi-jeddah-membership-card.webp", caption: "Wadi Jeddah Student Club membership card" },
+      { src: "images/experience/wadi-jeddah-acceptance.webp", caption: "Wadi Jeddah Student Club acceptance" }
+    ],
+    imagesLabel: "View membership card"
+  },
+  {
     date: "Summer 2026",
     role: "Summer camp assistant",
     org: "Manara Sports Academy (MSA) Summer Camp",
