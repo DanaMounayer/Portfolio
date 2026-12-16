@@ -261,8 +261,8 @@ window.SEMESTERS = [
 
 window.CERT_GROUPS = [
   { id: "all", label: "All" },
-  { id: "ai", label: "Technical courses" },
   { id: "competitions", label: "Competitions" },
+  { id: "ai", label: "Technical courses" },
   { id: "honors", label: "Academic honors" },
   { id: "volunteer", label: "Volunteering & community" }
 ];
@@ -280,8 +280,6 @@ window.CERTIFICATES = [
     date: "Apr 2026", verify: "https://coursera.org/verify/BGSEVDZQZMV5", image: "images/certs/deeplearning-ai-linear-algebra.webp" },
   { group: "ai", title: "Introduction to Containers with Docker, Kubernetes & OpenShift", kind: "Course", issuer: "IBM",
     date: "Apr 2026", verify: "https://coursera.org/verify/1SNXJ60GPA6Z", image: "images/certs/ibm-docker-kubernetes.webp" },
-  { group: "ai", title: "Introduction to DevOps", kind: "Course", issuer: "IBM",
-    date: "Apr 2026", image: "images/certs/ibm-devops.webp" },
   { group: "ai", title: "Anthropic Academy", kind: "4 certificates", issuer: "Anthropic",
     date: "Apr 2026",
     note: "Claude 101, Claude Code 101, Claude Code in Action, Introduction to Claude Cowork",
@@ -291,10 +289,10 @@ window.CERTIFICATES = [
       { src: "images/certs/anthropic-claude-code-in-action.webp", caption: "Claude Code in Action" },
       { src: "images/certs/anthropic-intro-claude-cowork.webp", caption: "Introduction to Claude Cowork" }
     ] },
-  { group: "ai", title: "User-facing trends 2025 (ترندات واجهة المستخدم)", kind: "Course · 1 hour", issuer: "NMKKN (نمكّن)",
-    date: "Oct 2025", image: "images/certs/nmkkn-ui-trends-2025.webp" },
   { group: "ai", title: "Foundations: Data, Data, Everywhere", kind: "Course", issuer: "Google",
     date: "Sep 2025", verify: "https://coursera.org/verify/W9M9321IR47V", image: "images/certs/google-data-everywhere.webp" },
+  { group: "ai", title: "Introduction to DevOps", kind: "Course", issuer: "IBM",
+    date: "Apr 2026", image: "images/certs/ibm-devops.webp" },
   { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition", kind: "Exhibition · 2 projects", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true, pair: true,
     note: "Exhibited two projects to industry guests: BADIRA (Profile-Guided Trustworthy Survival Intelligence for Women's Health) and LABEEB (adaptive tiny deep learning for water desalination).",
     images: [
