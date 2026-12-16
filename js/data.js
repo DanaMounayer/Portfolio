@@ -196,7 +196,7 @@ window.PAPERS = [
     finding: "Rule-based and weakly supervised extraction on MTSamples notes reached 95.3% status accuracy against human labels and caught 98.8% of missing information.",
     authors: "with Jwdee Alamam",
     stat: { value: "95.3%", label: "status accuracy" },
-    image: "images/papers/badira-voice.webp", file: "papers/badira-voice-clinical-nlp.pdf"
+    image: "images/papers/badira-voice.webp", file: "papers/badira-voice-clinical-nlp.pdf?v=2"
   },
   {
     course: "Deep Learning · CS4085", term: "Fall 2026",
@@ -212,7 +212,7 @@ window.PAPERS = [
     finding: "Eight classifiers stress-tested under imbalance, label noise and drift. Random Forest reached 84.7% accuracy and AUC 0.951.",
     authors: "with Sedra Al Jundi and Jwdee Alamam",
     stat: { value: "0.951", label: "AUC, Random Forest" },
-    image: "images/papers/preeclampsia.webp", file: "papers/early-prediction-of-preeclampsia.pdf"
+    image: "images/papers/preeclampsia.webp", file: "papers/early-prediction-of-preeclampsia.pdf?v=2"
   },
   {
     course: "Big Data Analytics · CS4074", term: "Spring 2026",
@@ -220,7 +220,7 @@ window.PAPERS = [
     finding: "A PySpark and Kafka pipeline across three simulated hospitals: 84.85% accuracy, losing at most 3 points under attack, with federated learning converging in five rounds.",
     authors: "with Sara Imran",
     stat: { value: "84.85%", label: "accuracy under attack" },
-    image: "images/papers/heart-disease.webp", file: "papers/resilient-heart-disease-pipeline.pdf"
+    image: "images/papers/heart-disease.webp", file: "papers/resilient-heart-disease-pipeline.pdf?v=2"
   },
   {
     course: "Data Science · CS3072", term: "Spring 2026",
@@ -228,7 +228,7 @@ window.PAPERS = [
     finding: "EEG recordings reframed as seizure vs. non-seizure classification. Random Forest detected seizures with 97.4% accuracy.",
     authors: "with Jwdee Alamam",
     stat: { value: "97.4%", label: "seizure detection" },
-    image: "images/papers/eeg-seizure.webp", file: "papers/eeg-seizure-detection.pdf"
+    image: "images/papers/eeg-seizure.webp", file: "papers/eeg-seizure-detection.pdf?v=2"
   },
   {
     course: "Artificial Intelligence · CS3081", term: "Fall 2025",
