@@ -291,8 +291,6 @@ window.CERTIFICATES = [
       { src: "images/certs/anthropic-claude-code-in-action.webp", caption: "Claude Code in Action" },
       { src: "images/certs/anthropic-intro-claude-cowork.webp", caption: "Introduction to Claude Cowork" }
     ] },
-  { group: "ai", title: "User-facing trends 2025 (ترندات واجهة المستخدم)", kind: "Course · 1 hour", issuer: "NMKKN (نمكّن)",
-    date: "Oct 2025", image: "images/certs/nmkkn-ui-trends-2025.webp" },
   { group: "ai", title: "Foundations: Data, Data, Everywhere", kind: "Course", issuer: "Google",
     date: "Sep 2025", verify: "https://coursera.org/verify/W9M9321IR47V", image: "images/certs/google-data-everywhere.webp" },
   { group: "competitions", title: "Effat AI Clinic for Industry: Project Exhibition", kind: "Exhibition · 2 projects", issuer: "Effat Center for AI, Effat University", date: "Dec 2026", featured: true, pair: true,
