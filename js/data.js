@@ -72,15 +72,15 @@ window.PROJECTS = [
   },
   {
     name: "LABEEB",
-    highlight: "Small model first, larger model when unsure",
+    highlight: "Big-model accuracy, 49% lower latency",
     meta: "Deep Learning · 2026",
-    short: "Adaptive tiny deep learning that predicts desalination freshwater output, escalating to a larger LSTM only when uncertain.",
+    short: "A virtual flow sensor for desalination: a tiny LSTM answers first and calls a larger one only when unsure, keeping the same accuracy with 49% lower latency.",
     title: "LABEEB: adaptive tiny deep learning for smart water desalination",
     course: "Deep Learning · CS4085 · Fall 2026 · with Jwdee Alamam",
     categories: ["ai"],
     summary:
-      "Predicts permeate flow in reverse-osmosis desalination from a short window of sensor readings. A small LSTM distilled from a larger MC Dropout LSTM answers when confident and escalates when uncertainty is high, and a rule-based scheduler picks a computing node from battery level, renewable energy, workload and capacity. Uses NREL's experimental reverse-osmosis dataset. Exhibited at the Effat AI Clinic for Industry in December 2026.",
-    tech: ["PyTorch", "LSTM", "MC Dropout", "Knowledge Distillation", "TinyDL", "Matplotlib"],
+      "A virtual flow sensor for reverse-osmosis desalination: it estimates the fresh-water (permeate) flow from 7 other process sensors, as a backup and check for the real flow meter. A tiny LSTM (5.8k parameters, 15.8× smaller) distilled from a larger MC Dropout LSTM answers every request and calls the larger model only when its uncertainty is high (about 20% of the time). In grouped 5-fold cross-validation over all 30 NREL files, LABEEB matched the larger model's accuracy (RMSE 0.164 vs 0.163 L/min) with 49% lower latency. Published as an IEEE-format paper, with posters and a video demo. Exhibited at the Effat AI Clinic for Industry in December 2026.",
+    tech: ["PyTorch", "LSTM", "MC Dropout", "Knowledge Distillation", "TinyDL", "Cross-validation"],
     tagCount: 6,
     link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project"
   },
@@ -201,10 +201,10 @@ window.PAPERS = [
   {
     course: "Deep Learning · CS4085", term: "Fall 2026",
     title: "LABEEB: adaptive tiny deep learning for smart water desalination",
-    finding: "A 15.8× smaller distilled LSTM answers first and calls the larger MC Dropout LSTM only when unsure: within 4.4% of the large model's error, 47% faster and with 74% fewer MACs.",
-    authors: "with Jwdee Alamam",
-    stat: { value: "47%", label: "faster, 74% fewer MACs" },
-    image: "images/papers/labeeb.webp", file: "papers/labeeb-adaptive-tiny-deep-learning.pdf"
+    finding: "A 15.8× smaller distilled LSTM answers first and calls the larger MC Dropout LSTM only when unsure. Over grouped 5-fold cross-validation on 30 files it kept the larger model's accuracy with 49% lower latency.",
+    authors: "with Jwdee Alamam and Dr. Naila Marir",
+    stat: { value: "49%", label: "lower latency, same accuracy" },
+    image: "images/papers/labeeb.webp?v=2", file: "papers/labeeb-adaptive-tiny-deep-learning.pdf?v=2"
   },
   {
     course: "Machine Learning · CS4082", term: "Spring 2026",
