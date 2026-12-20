@@ -320,13 +320,6 @@ image: "images/certs/startsmart-badira-2026.webp?v=2" },
    "images" is optional: adds a link that opens them in the viewer. */
 window.EXPERIENCE = [
   {
-    date: "2026–2027",
-    role: "Artificial Intelligence Specialization",
-    org: "KAUST Academy, King Abdullah University of Science and Technology",
-    logo: "images/logos/kaust-academy.webp",
-    text: "Completed the online stage of the KAUST Academy AI Specialization 2026–2027: Introduction to Modern AI, with extra modules in Python and Linear Algebra. Acceptance into the specialization is still pending."
-  },
-  {
     date: "Nov 2026",
     role: "Active member",
     org: "Wadi Jeddah Student Club, Wadi Jeddah Innovation Hub",
