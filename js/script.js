@@ -264,7 +264,7 @@
       '<div class="tile-face"><p class="tile-meta">' + esc(area) + " · " + esc(p.term) + "</p>" +
         "<h3>" + esc(p.title) + "</h3></div>" +
       '<button class="tile-toggle" type="button" aria-expanded="false">' +
-        '<span class="sr-only">Show summary: ' + esc(p.title) + '</span><span aria-hidden="true">+</span></button>' +
+        '<span class="sr-only">Show summary: ' + esc(p.title) + '</span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>' +
       '<div class="tile-back">' +
         (p.stat ? '<p class="tile-stat"><strong>' + esc(p.stat.value) + "</strong> " + esc(p.stat.label) + "</p>" : "") +
         "<p>" + esc(p.finding) + "</p>" +
@@ -376,8 +376,8 @@
     var list = ordered.filter(function (c) { return c.group === g.id; });
     return '<div class="shelf">' +
       '<div class="shelf-head"><h3>' + esc(g.label) + '<span class="count">' + list.length + "</span></h3>" +
-        '<div class="shelf-nav"><button type="button" class="shelf-btn" data-dir="-1" aria-label="Scroll ' + esc(g.label) + ' left">\u2039</button>' +
-        '<button type="button" class="shelf-btn" data-dir="1" aria-label="Scroll ' + esc(g.label) + ' right">\u203a</button></div></div>' +
+        '<div class="shelf-nav"><button type="button" class="shelf-btn" data-dir="-1" aria-label="Scroll ' + esc(g.label) + ' left"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>' +
+        '<button type="button" class="shelf-btn" data-dir="1" aria-label="Scroll ' + esc(g.label) + ' right"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button></div></div>' +
       '<div class="shelf-track" tabindex="0" aria-label="' + esc(g.label) + '">' + list.map(certCard).join("") + "</div></div>";
   }).join("");
   var syncShelf = function (shelf) {
