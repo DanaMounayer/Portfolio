@@ -888,3 +888,19 @@ button.cert-thumb.pair:hover .p1 { transform: translate(3%, 3%); }
   .grid-disc { animation: disc-drift 12s ease-in-out infinite alternate; }
 }
 @keyframes disc-drift { from { transform: translate(7%, 7%); } to { transform: translate(-6%, 8%); } }
+
+/* ---------- Polish pass (Dec 2026): touch targets, icons, browser surfaces ---------- */
+::selection { background: color-mix(in srgb, var(--accent-2) 28%, transparent); color: inherit; }
+input, textarea { caret-color: var(--navy); }
+a { text-underline-offset: .2em; text-decoration-thickness: from-font; }
+.hero-facts dd, .tile-stat strong, .exp time, .case-side strong, .shelf-head .count, .filter .count { font-variant-numeric: tabular-nums; }
+.filter { min-height: 40px; }
+.shelf-btn { width: 40px; height: 40px; display: inline-grid; place-items: center; padding: 0; }
+.tile-toggle { display: inline-grid; place-items: center; }
+.tile-toggle svg { display: block; }
+.volunteer-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .volunteer-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) {
+  .volunteer-grid { grid-template-columns: 1fr; }
+  .toolbar .search, .search input { width: 100%; }
+}
