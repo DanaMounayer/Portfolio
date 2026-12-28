@@ -400,7 +400,7 @@ nav a[aria-current="true"] { color: var(--on-accent); }
 .proj-actions .proj-live { margin-top: 0; }
 .proj-photos {
   position: relative; z-index: 1; font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer;
-  padding: .5rem 1rem; border-radius: 10px; color: var(--navy); background: transparent; border: 1px solid var(--line);
+  padding: .5rem 1rem; border-radius: 10px; color: var(--navy); background: transparent; border: 1px solid var(--line); text-decoration: none;
 }
 .proj-photos:hover { border-color: currentColor; }
 .projects-dark .proj-photos { color: #e8eefb; border-color: rgba(255,255,255,.22); }

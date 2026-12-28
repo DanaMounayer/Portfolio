@@ -141,8 +141,9 @@
       }).join("") + "</ul>" : "") +
       '<div class="proj-foot"><ul class="tags">' + (p.tech || []).slice(0, p.tagCount || 2).map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
         '<div class="proj-icons">' + icons + "</div></div>" +
-      (p.demo || p.photos ? '<div class="proj-actions">' +
+      (p.demo || p.photos || p.video ? '<div class="proj-actions">' +
         (p.demo ? '<a class="proj-live" href="' + esc(p.demo) + '" target="_blank" rel="noopener">' + esc(p.demoLabel || "Visit the live site") + '</a>' : "") +
+        (p.video ? '<a class="proj-photos" href="' + esc(p.video) + '" target="_blank" rel="noopener">Watch the video</a>' : "") +
         (p.photos ? '<button type="button" class="proj-photos" data-gallery="' + (p._gallery || (p._gallery = registerGallery(p.photos))) + '">' + esc(p.photosLabel || "View photos") + "</button>" : "") +
       "</div>" : "") +
     "</article>";
