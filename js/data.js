@@ -147,7 +147,7 @@ window.PROJECTS = [
   },
   {
     name: "Wearable Seizure Monitoring",
-    highlight: "Alerts in under 5 seconds",
+    highlight: "Designed for alerts in under 5 seconds",
     meta: "Software Engineering · 2026",
     short: "Wearable EEG, heart-rate and motion sensors feed real-time seizure detection with caregiver alerts.",
     title: "Smart wearable system for seizure monitoring and emergency response",
@@ -173,14 +173,14 @@ window.PROJECTS = [
   },
   {
     name: "On The Go",
-    highlight: "8 drive-thrus · live site",
+    highlight: "24 drive-thrus in 6 cities · live site",
     meta: "Web Development · 2024",
-    short: "Jeddah drive-thru guide with menus, prices, ratings, reviews, search and favourites.",
-    title: "On The Go: drive-thru guide for Jeddah",
+    short: "Saudi drive-thru guide (Jeddah, Riyadh and more) with menus, prices, ratings, reviews, search and favourites.",
+    title: "On The Go: drive-thru guide for Saudi Arabia",
     course: "Web Application Development · CS2111 · Fall 2024 · with Jwdee Alamam",
     categories: ["web"],
     summary:
-      "A guide to Jeddah's drive-thrus with full menus and prices, ratings and reviews. Visitors can search by dish, filter by category, save favourites, post reviews with star ratings and send messages through a validated contact form.",
+      "A guide to 24 drive-thrus across Jeddah, Riyadh, Makkah, Madinah, Dammam and Abha, with full menus and prices, ratings and reviews. Visitors can pick a city, search by dish, filter by category, save favourites, post reviews with star ratings and send messages through a validated contact form.",
     tech: ["HTML", "CSS", "JavaScript", "PHP"],
     tagCount: 4,
     link: "https://github.com/DanaMounayer/CS2111-Web-Development-Project",
