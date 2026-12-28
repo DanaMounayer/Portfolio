@@ -82,7 +82,8 @@ window.PROJECTS = [
       "A virtual flow sensor for reverse-osmosis desalination: it estimates the fresh-water (permeate) flow from 7 other process sensors, as a backup and check for the real flow meter. A tiny LSTM (5.8k parameters, 15.8× smaller) distilled from a larger MC Dropout LSTM answers every request and calls the larger model only when its uncertainty is high (about 20% of the time). In grouped 5-fold cross-validation over all 30 NREL files, LABEEB matched the larger model's accuracy (RMSE 0.164 vs 0.163 L/min) with 49% lower latency. Published as an IEEE-format paper, with posters and a video demo. Exhibited at the Effat AI Clinic for Industry in December 2026.",
     tech: ["PyTorch", "LSTM", "MC Dropout", "Knowledge Distillation", "TinyDL", "Cross-validation"],
     tagCount: 6,
-    link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project"
+    link: "https://github.com/DanaMounayer/CS4085-Deep-learning/tree/main/project",
+    video: "https://drive.google.com/file/d/1kyU2Q0AlvGZ_MA1FH_ZmztErjzXZWGg5/view"
   },
   {
     summary:
