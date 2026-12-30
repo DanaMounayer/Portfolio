@@ -2,7 +2,7 @@
 
 Source for my personal portfolio site: **[danamounayer.github.io/Portfolio](https://danamounayer.github.io/Portfolio/)**
 
-I'm an Artificial Intelligence student at Effat University focusing on machine learning, deep learning, NLP and big data, mostly applied to healthcare. The site collects my projects, research papers, certificates, experience and CV.
+I'm a Computer Science student at Effat University, specialized in Artificial Intelligence, focusing on machine learning, deep learning, NLP and big data, mostly applied to healthcare. The site collects my projects, research papers, certificates, experience and CV.
 
 ## What's on the site
 
